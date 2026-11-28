@@ -33,17 +33,25 @@ pre.diff div{padding:0 12px;white-space:pre}
 .dh{font-weight:700;padding-top:10px!important;border-top:1px solid var(--line);margin-top:6px}
 .dh:first-child{border-top:0;margin-top:0;padding-top:0!important}
 details summary{cursor:pointer;font-weight:600;margin:10px 0}
-nav a{margin-right:14px;color:var(--acc)}
+a{color:var(--acc)} nav a{margin-right:14px}
+.rgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,520px),1fr));gap:18px;margin-top:12px}
+.rcard{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:4px 14px 12px}
+.rcard h3{margin:10px 0 8px}
+.rpair{display:grid;grid-template-columns:1fr 1fr;gap:10px} .rpair figure{margin:0}
+.rpair img{width:100%;aspect-ratio:1;object-fit:contain;border:1px solid var(--line);border-radius:4px}
 </style></head><body><main>
-<h1>Rev 0 fix: 1x0p5, 0p5x1, 0p5x0p5</h1>
-<p class='mut'>Branch <code>nextpcb-drc</code> · working copy vs <code>7f8c6fd</code> (“1x1 passed”) · generated 2026-11-14 00:03</p>
-<nav><a href='#summary'>Summary</a><a href='#rules'>Rules diff</a><a href='#tools'>Tool diff</a><a href='#0p5x0p5'>0p5x0p5</a><a href='#1x0p5'>1x0p5</a><a href='#0p5x1'>0p5x1</a><a href='#pcb'>Board file stats</a></nav>
+<h1>Rev 0 fix: all four run 2 boards</h1>
+<p class='mut'>Branch <code>nextpcb-drc</code> · 1x1: <code>3088e84</code> (original) → <code>7f8c6fd</code> (“1x1 passed”) · 1x0p5, 0p5x1, 0p5x0p5: <code>7f8c6fd</code> → <code>3458335</code> (“justflewhome”) · generated 2026-11-14, 1x1 and renders added the same day</p>
+<nav><a href='#summary'>Summary</a><a href='#renders'>Renders</a><a href='#rules'>Rules diff</a><a href='#tools'>Tool diff</a><a href='#1x1'>1x1</a><a href='#0p5x0p5'>0p5x0p5</a><a href='#1x0p5'>1x0p5</a><a href='#0p5x1'>0p5x1</a><a href='#pcb'>Board file stats</a></nav>
 
-<div class='callout'>Same process as the 1x1, which passed NextPCB&#x27;s Rev 0 check. The board-level hole rules were raised to NextPCB&#x27;s limits: via hole clearance 0.25 mm, pad hole 0.31 mm, hole-to-hole 0.254 mm same net / 0.3048 mm different nets. <code>tools/rev0fix</code> then moved vias and free track corners until KiCad DRC showed no blocking items. No via drill, track width or pad changed, and no footprint moved except <b>C108 on the 0p5x1, 0.095 mm left</b>. Each board was exported to a fresh 12-file upload zip. <b>The 0p5x1 has three choices that need your OK before upload</b> (see its section).</div>
+<div class='callout'>All four boards went through the same process. The 1x1 went first and <b>passed NextPCB&#x27;s Rev 0 check</b>; the other three followed. The board-level hole rules were raised to NextPCB&#x27;s limits: via hole clearance 0.25 mm, pad hole 0.31 mm, hole-to-hole 0.254 mm same net / 0.3048 mm different nets. <code>tools/rev0fix</code> then moved vias and free track corners until KiCad DRC showed no blocking items. No via drill, track width or pad changed, and no footprint moved except <b>C108 on the 0p5x1, 0.095 mm left</b>. Each board was exported to a fresh 12-file upload zip. The 1x1 also had two duplicate vias (<code>/pad_3</code>, <code>/pad_4</code>) deleted before this, which cleared Rev 0&#x27;s first two hole-spacing errors. <b>The 0p5x1 has three choices that need your OK before upload</b> (see its section).</div>
 
 <h2 id='summary'>Summary</h2>
-<div class='scroll'><table><tr><th>Board</th><th>Hole items before</th><th>After</th><th>Vias moved</th><th>Track pieces moved</th><th>Largest via move</th><th>Upload zip</th></tr><tr><td><a href='#0p5x0p5'>0p5x0p5</a></td><td class='n'>88</td><td class='n'>0</td><td class='n'>51</td><td class='n'>270</td><td class='n'>0.084 mm</td><td class='n'><code>0p5x0p5-cob_REV0-UPLOAD_2026-11-12_v1.zip</code></td><td><span class='pill ok'>Ready</span></td></tr><tr><td><a href='#1x0p5'>1x0p5</a></td><td class='n'>140</td><td class='n'>0</td><td class='n'>61</td><td class='n'>334</td><td class='n'>0.227 mm</td><td class='n'><code>mezzanine-1x0p5_REV0-UPLOAD_2026-11-12_v1.zip</code></td><td><span class='pill ok'>Ready</span></td></tr><tr><td><a href='#0p5x1'>0p5x1</a></td><td class='n'>194</td><td class='n'>0</td><td class='n'>75</td><td class='n'>426</td><td class='n'>0.209 mm</td><td class='n'><code>mezzanine-0p5x1_REV0-UPLOAD_2026-11-14_v1.zip</code></td><td><span class='pill warn'>Needs your OK</span></td></tr></table></div>
-<ul class='notes'><li>Hole items are KiCad DRC <code>hole_clearance</code> + <code>hole_to_hole</code> errors under the Rev 0 rules. The other DRC items (library footprint mismatches, silkscreen over copper, one text height) were there before; the small changes in them are listed per board.</li><li>Nothing is committed yet. The boards, rules and zips are in the working copy on branch <code>nextpcb-drc</code>.</li></ul>
+<div class='scroll'><table><tr><th>Board</th><th>Hole items before</th><th>After</th><th>Vias moved</th><th>Track pieces moved</th><th>Largest via move</th><th>Upload zip</th><th>Status</th></tr><tr><td><a href='#1x1'>1x1</a></td><td class='n'>220</td><td class='n'>0</td><td class='n'>64</td><td class='n'>322</td><td class='n'>0.182 mm</td><td class='n'><code>1x1-mezzanine_REV0-UPLOAD_2026-11-10_v3.zip</code></td><td><span class='pill ok'>Passed Rev 0</span></td></tr><tr><td><a href='#0p5x0p5'>0p5x0p5</a></td><td class='n'>88</td><td class='n'>0</td><td class='n'>51</td><td class='n'>270</td><td class='n'>0.084 mm</td><td class='n'><code>0p5x0p5-cob_REV0-UPLOAD_2026-11-12_v1.zip</code></td><td><span class='pill ok'>Ready</span></td></tr><tr><td><a href='#1x0p5'>1x0p5</a></td><td class='n'>140</td><td class='n'>0</td><td class='n'>61</td><td class='n'>334</td><td class='n'>0.227 mm</td><td class='n'><code>mezzanine-1x0p5_REV0-UPLOAD_2026-11-12_v1.zip</code></td><td><span class='pill ok'>Ready</span></td></tr><tr><td><a href='#0p5x1'>0p5x1</a></td><td class='n'>194</td><td class='n'>0</td><td class='n'>75</td><td class='n'>426</td><td class='n'>0.209 mm</td><td class='n'><code>mezzanine-0p5x1_REV0-UPLOAD_2026-11-14_v1.zip</code></td><td><span class='pill warn'>Needs your OK</span></td></tr></table></div>
+<ul class='notes'><li>Hole items are KiCad DRC <code>hole_clearance</code> + <code>hole_to_hole</code> errors under the Rev 0 rules. The other DRC items (library footprint mismatches, silkscreen over copper, one text height) were there before; the small changes in them are listed per board.</li><li>Everything here is committed on branch <code>nextpcb-drc</code>: the 1x1 in <code>7f8c6fd</code>, the other three in <code>3458335</code>.</li><li>The 1x1&#x27;s counts compare the original board (<code>3088e84</code>) with the passing one, both checked under the Rev 0 rules.</li></ul>
+<h2 id='renders'>Renders of the current boards</h2>
+<p class='mut'>KiCad 3D renders (<code>kicad-cli pcb render --quality high</code>) of the boards as committed in <code>3458335</code>, the same files the upload zips came from. Click any image for the full 2000 px version. The die area shows KiCad&#x27;s grey die model, not copper. Inner layers don&#x27;t show here; they are in each board&#x27;s overlays below.</p>
+<div class='rgrid'><div class='rcard'><h3>1x1 <span class='pill ok'>Passed Rev 0</span></h3><div class='rpair'><figure><a href='renders/1x1_top.png'><img src='renders/1x1_top.png' loading='lazy' alt='1x1 top render'></a><figcaption>Top</figcaption></figure><figure><a href='renders/1x1_bottom.png'><img src='renders/1x1_bottom.png' loading='lazy' alt='1x1 bottom render'></a><figcaption>Bottom</figcaption></figure></div></div><div class='rcard'><h3>1x0p5 <span class='pill ok'>Ready</span></h3><div class='rpair'><figure><a href='renders/1x0p5_top.png'><img src='renders/1x0p5_top.png' loading='lazy' alt='1x0p5 top render'></a><figcaption>Top</figcaption></figure><figure><a href='renders/1x0p5_bottom.png'><img src='renders/1x0p5_bottom.png' loading='lazy' alt='1x0p5 bottom render'></a><figcaption>Bottom</figcaption></figure></div></div><div class='rcard'><h3>0p5x1 <span class='pill warn'>Needs your OK</span></h3><div class='rpair'><figure><a href='renders/0p5x1_top.png'><img src='renders/0p5x1_top.png' loading='lazy' alt='0p5x1 top render'></a><figcaption>Top</figcaption></figure><figure><a href='renders/0p5x1_bottom.png'><img src='renders/0p5x1_bottom.png' loading='lazy' alt='0p5x1 bottom render'></a><figcaption>Bottom</figcaption></figure></div></div><div class='rcard'><h3>0p5x0p5 <span class='pill ok'>Ready</span></h3><div class='rpair'><figure><a href='renders/0p5x0p5_top.png'><img src='renders/0p5x0p5_top.png' loading='lazy' alt='0p5x0p5 top render'></a><figcaption>Top</figcaption></figure><figure><a href='renders/0p5x0p5_bottom.png'><img src='renders/0p5x0p5_bottom.png' loading='lazy' alt='0p5x0p5 bottom render'></a><figcaption>Bottom</figcaption></figure></div></div></div>
 
 <h2 id='rules'>Rules diff (<code>.kicad_pro</code> and <code>.kicad_dru</code>)</h2>
 <p class='mut'>Board Setup minimums in each <code>.kicad_pro</code>, and the custom rules that rev0fix writes into each <code>.kicad_dru</code>. The 0p5x1 file also carries the U102 exemption and a rule that keeps the pour at 0.5 mm from the edge while vias and tracks may go to 0.45 mm.</p>
@@ -155,9 +163,42 @@ nav a{margin-right:14px;color:var(--acc)}
 <div class='add'>+  (condition &quot;A.Type == &#x27;Zone&#x27;&quot;)</div>
 <div class='add'>+  (constraint edge_clearance (min 0.5mm)))</div>
 <div class='add'>+# --- end rev0fix rules ---</div></pre>
+<h3>1x1 rules (original <code>3088e84</code> → <code>7f8c6fd</code>)</h3>
+<p class='mut'>The same Board Setup change and the same two custom rules as the boards above.</p>
+<pre class='diff'><div class='dh'>a/run-2/1x1-cob/1x1-mezzanine.kicad_dru b/run-2/1x1-cob/1x1-mezzanine.kicad_dru</div>
+<div class='hdr'>--- /dev/null</div>
+<div class='hdr'>+++ b/run-2/1x1-cob/1x1-mezzanine.kicad_dru</div>
+<div class='hunk'>@@ -0,0 +1,13 @@</div>
+<div class='add'>+(version 1)</div>
+<div class='add'>+</div>
+<div class='add'>+# --- rev0fix rules (generated by tools/rev0fix/rev0fix.py) ---</div>
+<div class='add'>+# NextPCB Rev 0 flagged pad holes at 0.233 and 0.253 mm from a trace while passing vias at 0.23 mm,</div>
+<div class='add'>+# so pad (component) holes get their own, larger hole clearance.</div>
+<div class='add'>+(rule &quot;rev0_pad_hole_to_copper&quot;</div>
+<div class='add'>+  (condition &quot;(A.Type == &#x27;Pad&#x27; &amp;&amp; A.Pad_Type == &#x27;Through-hole&#x27;) || (B.Type == &#x27;Pad&#x27; &amp;&amp; B.Pad_Type == &#x27;Through-hole&#x27;)&quot;)</div>
+<div class='add'>+  (constraint hole_clearance (min 0.31mm)))</div>
+<div class='add'>+</div>
+<div class='add'>+(rule &quot;rev0_hole_to_hole_diff_net&quot;</div>
+<div class='add'>+  (condition &quot;A.NetName != B.NetName&quot;)</div>
+<div class='add'>+  (constraint hole_to_hole (min 0.3048mm)))</div>
+<div class='add'>+# --- end rev0fix rules ---</div>
+<div class='dh'>a/run-2/1x1-cob/1x1-mezzanine.kicad_pro b/run-2/1x1-cob/1x1-mezzanine.kicad_pro</div>
+<div class='hdr'>--- a/run-2/1x1-cob/1x1-mezzanine.kicad_pro</div>
+<div class='hdr'>+++ b/run-2/1x1-cob/1x1-mezzanine.kicad_pro</div>
+<div class='hunk'>@@ -150,8 +150,8 @@</div>
+<div class='ctx'>         &quot;min_connection&quot;: 0.1,</div>
+<div class='ctx'>         &quot;min_copper_edge_clearance&quot;: 0.5,</div>
+<div class='ctx'>         &quot;min_groove_width&quot;: 0.0,</div>
+<div class='del'>-        &quot;min_hole_clearance&quot;: 0.2,</div>
+<div class='del'>-        &quot;min_hole_to_hole&quot;: 0.205,</div>
+<div class='add'>+        &quot;min_hole_clearance&quot;: 0.25,</div>
+<div class='add'>+        &quot;min_hole_to_hole&quot;: 0.254,</div>
+<div class='ctx'>         &quot;min_microvia_diameter&quot;: 0.2,</div>
+<div class='ctx'>         &quot;min_microvia_drill&quot;: 0.1,</div>
+<div class='ctx'>         &quot;min_resolved_spokes&quot;: 1,</div></pre>
 
 <h2 id='tools'>Tool diff</h2>
-<p class='mut'>Changes to the repo tools since the 1x1 commit. Most were needed for the 0p5x1, which is much denser around U102 than the other boards. The 0p5x0p5 and 1x0p5 were done first, with the earlier tools.</p>
+<p class='mut'>Changes to the repo tools since the 1x1 commit. The tools themselves (<code>tools/pcbdiff</code>, <code>tools/rev0fix</code>) were created for the 1x1 in <code>032f9f5</code> and <code>7f8c6fd</code>. Most were needed for the 0p5x1, which is much denser around U102 than the other boards. The 0p5x0p5 and 1x0p5 were done first, with the earlier tools.</p>
 <ul class='notes'><li><b><code>solve.py</code> sees more obstacles.</b> It now sees copper graphics, such as the logo on the 1x0p5 that a via had been moved into, and pad-specific clearances (U102&#x27;s die-pad holes need 0.18 mm). It also catches two tracks that would cross after a move, not only ends that come too close.</li><li><b><code>solve.py</code> keeps the pour connected.</b> A via may not move closer to a pad that only the pour feeds (17 such pads on the 0p5x1). An item near the board edge may move toward it only while the pour strip between them stays 0.25 mm wide. Without these, the 0p5x1&#x27;s bottom GND strip was cut and U101&#x27;s MP pads were stranded.</li><li><b>New <code>rev0fix.py</code> options.</b> <code>--ignore-fp REF</code> (U102 exemption), <code>--ignore-cu</code>, <code>--edge</code> (vias and tracks to 0.45 mm, pour kept at 0.5 mm), <code>--near</code>, <code>--reach</code>. When DRC is already clean, <code>--export</code> runs no rounds, so hand fixes are kept.</li><li><b>New hand-fix scripts.</b> <code>movefp.py</code> moves a footprint and drags its track ends (C108). <code>nudge.py</code> moves one via or corner and drags its track ends (the two 0p5x1 hand fixes).</li><li><b><code>pcbdiff/extract.py</code></b> now records each pad&#x27;s own clearance and the copper graphics, for the solver and the diff.</li></ul>
 <details><summary>Show the code diff</summary><pre class='diff'><div class='dh'>a/tools/pcbdiff/extract.py b/tools/pcbdiff/extract.py</div>
 <div class='hdr'>--- a/tools/pcbdiff/extract.py</div>
@@ -638,6 +679,16 @@ nav a{margin-right:14px;color:var(--acc)}
 <div class='add'>+pcbnew.SaveBoard(board_path, b)</div></pre></details>
 
 
+<section id='1x1'>
+  <h2>1x1 <span class='pill ok'>Passed Rev 0</span></h2>
+  <p class='mut'><code>run-2/1x1-cob/1x1-mezzanine.kicad_pcb</code></p>
+  <table class='facts'><tr><th>DRC hole items</th><td>199 hole clearance + 21 hole to hole → <b>0</b></td></tr><tr><th>Moved</th><td>64 vias (largest 0.182 mm, mean 0.044 mm) and 322 track pieces (81 corners), in one round</td></tr><tr><th>Removed before the fix</th><td>two duplicate vias, <code>/pad_3</code> at (165.250, 87.804) and <code>/pad_4</code> at (165.790, 88.210)</td></tr><tr><th>Unchanged</th><td>via drills, track widths, pads, footprints, board edge rules</td></tr><tr><th>Teardrops</th><td>160 → 153 (KiCad dropped the ones that no longer fit)</td></tr><tr><th>Pour</th><td>refilled; 0 unconnected items</td></tr><tr><th>Other DRC items</th><td>24 before, 24 after</td></tr><tr><th>Upload zip</th><td><code>run-2/1x1-cob/production/1x1-mezzanine_REV0-UPLOAD_2026-11-10_v3.zip</code> (12 files)</td></tr><tr><th>Rev 0 result</th><td><b>Passed</b>: DFM showed no errors (ENIG, 1.0 mm, 1 oz)</td></tr></table>
+  <ul class="notes"><li>The v1 and v2 zips were removed. v2 was flagged at pad 77, a component hole 0.253 mm from a trace. That is why pad holes now get their own 0.31 mm rule.</li></ul>
+  <p><a class='btn' href='1x1/index.html'>Full geometry diff for this board →</a>
+     <span class='mut'>every moved via and track, every hole gap before → after, zoomed crops</span></p>
+  <div class='layers'><figure><a href='1x1/B_Cu.png'><img src='1x1/B_Cu.png' loading='lazy'></a><figcaption>B.Cu</figcaption></figure><figure><a href='1x1/F_Cu.png'><img src='1x1/F_Cu.png' loading='lazy'></a><figcaption>F.Cu</figcaption></figure><figure><a href='1x1/In1_Cu.png'><img src='1x1/In1_Cu.png' loading='lazy'></a><figcaption>In1.Cu</figcaption></figure><figure><a href='1x1/In2_Cu.png'><img src='1x1/In2_Cu.png' loading='lazy'></a><figcaption>In2.Cu</figcaption></figure></div>
+  <p class='mut small'>Overlays: grey unchanged, red only in the original board (removed), green only in the passing board (added).</p>
+</section>
 <section id='0p5x0p5'>
   <h2>0p5x0p5 <span class='pill ok'>Ready</span></h2>
   <p class='mut'><code>run-2/0p5x0p5-cob/0p5x0p5-cob.kicad_pcb</code></p>
@@ -675,5 +726,8 @@ nav a{margin-right:14px;color:var(--acc)}
  run-2/0p5x1-cob/mezzanine-0p5x1.kicad_pcb | 12623 ++++++++++++++++++++++++++++++++--------------------------------
  run-2/1x0p5-cob/mezzanine-1x0p5.kicad_pcb | 13267 ++++++++++++++++++++++++++++++++++----------------------------------
  3 files changed, 17747 insertions(+), 17152 deletions(-)
+
+ 1x1, 3088e84 → 7f8c6fd:
+ run-2/1x1-cob/1x1-mezzanine.kicad_pcb     | 11969 +++++++++----------
 </div></pre>
 </main></body></html>

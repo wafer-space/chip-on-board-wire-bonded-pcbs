@@ -1,0 +1,980 @@
+<!doctype html><html><head><meta charset='utf-8'><title>pcbdiff 1x1-mezzanine.kicad_pcb</title>
+<style>
+    :root{--bg:#111;--fg:#ddd;--mut:#999;--line:#333;--red:#eb463c;--grn:#46e15f;--yel:#ffd700}
+    body{background:var(--bg);color:var(--fg);font:14px/1.45 system-ui,Segoe UI,sans-serif;margin:0;padding:16px 20px 60px}
+    h1{font-size:20px;margin:0 0 4px} h2{font-size:16px;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:4px}
+    .mut{color:var(--mut)} table{border-collapse:collapse;margin:6px 0} td,th{border-bottom:1px solid var(--line);padding:3px 10px 3px 0;text-align:left;vertical-align:top}
+    th{color:var(--mut);font-weight:600} td.n{text-align:right;font-variant-numeric:tabular-nums}
+    .fixed{color:var(--grn)} .new.failure,.worse{color:var(--red)} .better{color:var(--yel)}
+    .key span{display:inline-block;width:12px;height:12px;margin:0 4px -2px 12px}
+    img{max-width:100%;border:1px solid var(--line)} .crops{display:flex;flex-wrap:wrap;gap:10px}
+    .crops figure{margin:0;max-width:460px} .crops img{max-width:460px} figcaption{color:var(--mut);font-size:12px}
+    details summary{cursor:pointer;color:var(--mut)}
+    </style></head><body>
+<h1>run-2\1x1-cob\1x1-mezzanine.kicad_pcb</h1><div class='mut'>A = <b>3088e84</b> &nbsp;→&nbsp; B = <b>3458335</b> &nbsp;·&nbsp; target hole-to-copper 0.25 mm, hole-to-hole 0.254 mm &nbsp;·&nbsp; generated 2026-11-14 03:13</div>
+<div class='key mut'>Overlays:<span style='background:#555'></span>unchanged<span style='background:var(--red)'></span>only in A (removed)<span style='background:var(--grn)'></span>only in B (added)<span style='border:2px solid var(--yel)'></span>numbered crop</div>
+<h2>Gaps under target</h2><table><tr><th>copper near a hole</th><th>A</th><th>B</th></tr>
+<tr><td>track</td><td class=n>86</td><td class=n>0</td></tr>
+<tr><td>via pad</td><td class=n>74</td><td class=n>0</td></tr>
+<tr><td>pad</td><td class=n>1</td><td class=n>0</td></tr>
+<tr><td>pour</td><td class=n>241</td><td class=n>0</td></tr>
+<tr><td>teardrop</td><td class=n>77</td><td class=n>0</td></tr>
+</table><div class='mut'>Counted per copper item and hole, so a via pair counts twice (each via's pad to the other's hole). Pour and teardrop gaps count once per layer.</div>
+<h2>Board Setup rules</h2>
+<table><tr><th>rule</th><th>A</th><th>B</th></tr><tr><td>min_hole_clearance</td><td>0.2</td><td>0.25</td></tr><tr><td>min_hole_to_hole</td><td>0.205</td><td>0.254</td></tr></table>
+<h2>Zones</h2>
+<table><tr><th>zone</th><th>settings</th><th>fill changed on</th></tr><tr><td>GND</td><td>—</td><td>B.Cu, F.Cu, In1.Cu, In2.Cu</td></tr></table>
+<div class='mut'>Teardrops: 160 → 153 (153 added, 160 removed, 0 reshaped). Teardrops that were not regenerated after their track moved keep their old shape.</div>
+<h2>Vias <span class='mut'>(64)</span></h2>
+<table><tr><th>change</th><th>net</th><th>moved mm</th><th>from</th><th>to</th><th>other</th></tr>
+<tr><td>moved</td><td>/pad_61</td><td>0.1824</td><td>(163.840, 80.760)</td><td>(163.940, 80.607)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_59</td><td>0.1431</td><td>(163.880, 79.790)</td><td>(163.990, 79.699)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.1221</td><td>(174.490, 77.940)</td><td>(174.509, 77.819)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>0.1152</td><td>(163.503, 80.294)</td><td>(163.478, 80.181)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>0.1098</td><td>(163.580, 83.010)</td><td>(163.480, 82.964)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_64</td><td>0.1056</td><td>(163.880, 81.750)</td><td>(163.924, 81.654)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>0.1049</td><td>(175.415, 83.133)</td><td>(175.415, 83.028)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>0.0974</td><td>(163.574, 77.747)</td><td>(163.480, 77.721)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>0.0959</td><td>(174.750, 79.050)</td><td>(174.822, 78.987)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0943</td><td>(175.340, 79.780)</td><td>(175.405, 79.848)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_58</td><td>0.0928</td><td>(163.640, 79.260)</td><td>(163.547, 79.254)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0899</td><td>(163.810, 84.970)</td><td>(163.826, 85.058)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_29</td><td>0.0730</td><td>(174.380, 80.330)</td><td>(174.314, 80.300)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_21</td><td>0.0680</td><td>(175.131, 83.633)</td><td>(175.198, 83.618)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0631</td><td>(163.840, 78.310)</td><td>(163.816, 78.252)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_65</td><td>0.0596</td><td>(163.481, 82.164)</td><td>(163.486, 82.104)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_69</td><td>0.0574</td><td>(163.910, 83.980)</td><td>(163.937, 84.031)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_31</td><td>0.0570</td><td>(174.330, 79.450)</td><td>(174.347, 79.396)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_53</td><td>0.0552</td><td>(163.940, 76.710)</td><td>(163.967, 76.662)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>0.0540</td><td>(174.724, 79.869)</td><td>(174.777, 79.861)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>0.0530</td><td>(174.295, 81.208)</td><td>(174.250, 81.235)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>0.0509</td><td>(174.351, 84.457)</td><td>(174.308, 84.484)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_23</td><td>0.0497</td><td>(174.320, 82.880)</td><td>(174.306, 82.928)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_28</td><td>0.0478</td><td>(174.750, 80.770)</td><td>(174.706, 80.789)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_66</td><td>0.0464</td><td>(164.002, 82.582)</td><td>(163.962, 82.561)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>0.0429</td><td>(175.390, 79.180)</td><td>(175.405, 79.220)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>0.0398</td><td>(174.760, 82.510)</td><td>(174.793, 82.532)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0363</td><td>(174.830, 81.420)</td><td>(174.858, 81.396)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_43</td><td>0.0362</td><td>(171.436, 74.456)</td><td>(171.403, 74.440)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>0.0360</td><td>(173.657, 75.443)</td><td>(173.692, 75.434)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_49</td><td>0.0344</td><td>(165.807, 75.038)</td><td>(165.838, 75.022)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>0.0311</td><td>(164.283, 87.096)</td><td>(164.256, 87.112)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>0.0266</td><td>(165.250, 87.804)</td><td>(165.274, 87.816)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>0.0247</td><td>(171.290, 88.410)</td><td>(171.268, 88.398)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0247</td><td>(162.890, 77.870)</td><td>(162.875, 77.890)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>0.0245</td><td>(175.380, 82.390)</td><td>(175.403, 82.383)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>0.0241</td><td>(162.880, 85.130)</td><td>(162.880, 85.106)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_3</td><td>0.0241</td><td>(162.880, 85.710)</td><td>(162.880, 85.734)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_40</td><td>0.0220</td><td>(173.070, 75.277)</td><td>(173.079, 75.297)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>0.0218</td><td>(163.916, 77.284)</td><td>(163.937, 77.290)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>0.0207</td><td>(164.260, 75.935)</td><td>(164.241, 75.942)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>0.0201</td><td>(166.990, 88.460)</td><td>(167.002, 88.444)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0195</td><td>(162.900, 83.150)</td><td>(162.881, 83.156)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>0.0190</td><td>(175.380, 76.770)</td><td>(175.379, 76.751)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>0.0189</td><td>(175.400, 77.360)</td><td>(175.401, 77.379)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_50</td><td>0.0185</td><td>(165.279, 75.306)</td><td>(165.270, 75.290)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_42</td><td>0.0182</td><td>(171.990, 74.710)</td><td>(171.974, 74.701)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>0.0172</td><td>(172.497, 88.235)</td><td>(172.514, 88.239)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>0.0172</td><td>(163.498, 83.579)</td><td>(163.487, 83.592)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_38</td><td>0.0169</td><td>(173.802, 76.036)</td><td>(173.806, 76.052)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>0.0166</td><td>(162.890, 78.640)</td><td>(162.890, 78.623)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>0.0159</td><td>(166.383, 88.405)</td><td>(166.374, 88.418)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>0.0138</td><td>(164.700, 87.541)</td><td>(164.703, 87.554)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_20</td><td>0.0130</td><td>(174.810, 84.110)</td><td>(174.819, 84.119)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_13</td><td>0.0120</td><td>(173.147, 88.005)</td><td>(173.143, 88.016)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>0.0090</td><td>(173.675, 87.698)</td><td>(173.681, 87.692)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_47</td><td>0.0085</td><td>(167.015, 74.510)</td><td>(167.015, 74.501)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>0.0084</td><td>(165.790, 88.210)</td><td>(165.783, 88.205)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>0.0056</td><td>(171.896, 88.343)</td><td>(171.895, 88.348)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_41</td><td>0.0054</td><td>(172.536, 74.983)</td><td>(172.538, 74.978)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_37</td><td>0.0044</td><td>(174.190, 76.560)</td><td>(174.187, 76.557)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>0.0033</td><td>(164.840, 75.745)</td><td>(164.837, 75.745)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_15</td><td>0.0019</td><td>(173.730, 87.049)</td><td>(173.730, 87.051)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>0.0011</td><td>(166.414, 74.734)</td><td>(166.413, 74.734)</td><td></td></tr>
+</table>
+<h2>Tracks <span class='mut'>(322)</span></h2>
+<table><tr><th>change</th><th>net</th><th>layer</th><th>max end moved mm</th><th>at (midpoint)</th><th>other</th></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0027</td><td>(164.688, 86.747)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0027</td><td>(164.688, 86.747)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0368</td><td>(164.185, 86.585)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0368</td><td>(164.458, 86.676)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0368</td><td>(164.185, 86.585)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_0</td><td>F.Cu</td><td>0.0368</td><td>(164.458, 86.676)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>B.Cu</td><td>0.0311</td><td>(164.412, 86.961)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>B.Cu</td><td>0.0311</td><td>(164.412, 86.961)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>F.Cu</td><td>0.0311</td><td>(164.279, 87.089)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>F.Cu</td><td>0.0311</td><td>(165.159, 87.058)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>F.Cu</td><td>0.0311</td><td>(165.159, 87.058)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_1</td><td>F.Cu</td><td>0.0311</td><td>(164.279, 87.089)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>B.Cu</td><td>0.0247</td><td>(171.245, 88.398)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>B.Cu</td><td>0.0247</td><td>(171.199, 88.198)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>B.Cu</td><td>0.0247</td><td>(171.205, 88.382)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>F.Cu</td><td>0.0247</td><td>(170.929, 88.354)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_10</td><td>F.Cu</td><td>0.0247</td><td>(171.243, 88.373)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>B.Cu</td><td>0.0056</td><td>(171.895, 88.305)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>B.Cu</td><td>0.0056</td><td>(171.497, 87.861)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>F.Cu</td><td>0.0304</td><td>(171.049, 87.949)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>F.Cu</td><td>0.0056</td><td>(171.873, 88.300)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>F.Cu</td><td>0.0304</td><td>(171.641, 88.120)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>F.Cu</td><td>0.0112</td><td>(170.479, 87.825)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_11</td><td>F.Cu</td><td>0.0056</td><td>(171.919, 88.324)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>B.Cu</td><td>0.0172</td><td>(171.952, 87.615)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>B.Cu</td><td>0.0172</td><td>(172.514, 88.204)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>F.Cu</td><td>0.0172</td><td>(172.513, 88.239)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>F.Cu</td><td>0.0023</td><td>(171.758, 87.878)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>F.Cu</td><td>0.0023</td><td>(171.966, 87.895)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_12</td><td>F.Cu</td><td>0.0172</td><td>(172.334, 88.067)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_13</td><td>B.Cu</td><td>0.0120</td><td>(173.037, 88.016)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_13</td><td>B.Cu</td><td>0.0120</td><td>(172.260, 87.338)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_13</td><td>F.Cu</td><td>0.0120</td><td>(173.112, 88.016)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_13</td><td>F.Cu</td><td>0.0120</td><td>(172.885, 87.813)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>B.Cu</td><td>0.0065</td><td>(173.174, 87.563)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>B.Cu</td><td>0.0090</td><td>(173.572, 87.693)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>B.Cu</td><td>0.0065</td><td>(173.395, 87.629)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>B.Cu</td><td>0.0065</td><td>(172.364, 86.911)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>F.Cu</td><td>0.0090</td><td>(173.583, 87.692)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_14</td><td>F.Cu</td><td>0.0090</td><td>(173.287, 87.501)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_15</td><td>B.Cu</td><td>0.0019</td><td>(173.699, 87.081)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_15</td><td>B.Cu</td><td>0.0019</td><td>(173.374, 87.111)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_15</td><td>F.Cu</td><td>0.0019</td><td>(172.909, 87.050)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>B.Cu</td><td>0.0509</td><td>(174.209, 84.486)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>B.Cu</td><td>0.0509</td><td>(174.259, 84.484)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>B.Cu</td><td>0.0509</td><td>(173.374, 84.474)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>F.Cu</td><td>0.0509</td><td>(174.261, 84.484)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>F.Cu</td><td>0.0509</td><td>(174.212, 84.486)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_19</td><td>F.Cu</td><td>0.0509</td><td>(173.825, 84.474)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>B.Cu</td><td>0.0138</td><td>(164.892, 87.357)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>B.Cu</td><td>0.0138</td><td>(164.892, 87.357)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>F.Cu</td><td>0.0138</td><td>(164.792, 87.457)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>F.Cu</td><td>0.0138</td><td>(164.792, 87.457)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>F.Cu</td><td>0.0006</td><td>(165.510, 87.360)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_2</td><td>F.Cu</td><td>0.0006</td><td>(165.510, 87.360)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_20</td><td>B.Cu</td><td>0.0130</td><td>(173.570, 84.024)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_20</td><td>B.Cu</td><td>0.0130</td><td>(174.774, 84.074)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_20</td><td>F.Cu</td><td>0.0130</td><td>(174.777, 84.076)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_20</td><td>F.Cu</td><td>0.0130</td><td>(174.087, 84.029)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_21</td><td>B.Cu</td><td>0.0680</td><td>(175.195, 83.620)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_21</td><td>B.Cu</td><td>0.0680</td><td>(173.784, 83.630)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_21</td><td>F.Cu</td><td>0.0680</td><td>(175.195, 83.620)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_21</td><td>F.Cu</td><td>0.0680</td><td>(174.323, 83.630)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>B.Cu</td><td>0.0724</td><td>(173.717, 83.368)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>B.Cu</td><td>0.0724</td><td>(174.898, 83.262)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>B.Cu</td><td>0.1049</td><td>(175.205, 83.080)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>B.Cu</td><td>0.0239</td><td>(172.502, 83.199)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>F.Cu</td><td>0.1049</td><td>(175.211, 83.081)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>F.Cu</td><td>0.0912</td><td>(173.743, 83.262)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>F.Cu</td><td>0.0343</td><td>(174.930, 83.229)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>F.Cu</td><td>0.1088</td><td>(174.514, 83.361)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_22</td><td>F.Cu</td><td>0.1088</td><td>(174.112, 83.349)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_23</td><td>B.Cu</td><td>0.0497</td><td>(173.543, 82.904)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_23</td><td>F.Cu</td><td>0.0497</td><td>(173.845, 82.849)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_23</td><td>F.Cu</td><td>0.0497</td><td>(174.278, 82.900)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>B.Cu</td><td>0.2828</td><td>(172.400, 82.355)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>B.Cu</td><td>0.2828</td><td>(174.554, 82.488)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>B.Cu</td><td>0.0398</td><td>(174.793, 82.527)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>F.Cu</td><td>0.0398</td><td>(174.092, 82.471)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>F.Cu</td><td>0.0398</td><td>(174.768, 82.507)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_24</td><td>F.Cu</td><td>0.0398</td><td>(174.783, 82.542)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>B.Cu</td><td>0.0771</td><td>(172.370, 81.065)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>B.Cu</td><td>0.0915</td><td>(171.322, 80.979)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>B.Cu</td><td>0.0915</td><td>(171.810, 80.915)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>B.Cu</td><td>0.0530</td><td>(173.361, 81.222)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>B.Cu</td><td>0.0074</td><td>(170.887, 81.052)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_27</td><td>F.Cu</td><td>0.0530</td><td>(173.853, 81.222)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_28</td><td>B.Cu</td><td>0.0478</td><td>(172.959, 80.730)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_28</td><td>B.Cu</td><td>0.0478</td><td>(174.690, 80.773)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_28</td><td>B.Cu</td><td>0.0351</td><td>(171.202, 80.679)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_28</td><td>F.Cu</td><td>0.0478</td><td>(174.101, 80.779)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_29</td><td>B.Cu</td><td>0.0730</td><td>(172.798, 80.288)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_29</td><td>B.Cu</td><td>0.0730</td><td>(174.300, 80.286)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_29</td><td>F.Cu</td><td>0.0730</td><td>(173.829, 80.410)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_29</td><td>F.Cu</td><td>0.0730</td><td>(174.266, 80.347)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>B.Cu</td><td>0.0266</td><td>(165.434, 87.638)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>B.Cu</td><td>0.0266</td><td>(165.434, 87.638)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>F.Cu</td><td>0.0266</td><td>(165.321, 87.769)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>F.Cu</td><td>0.0266</td><td>(165.321, 87.769)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>F.Cu</td><td>0.0266</td><td>(165.645, 87.716)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_3</td><td>F.Cu</td><td>0.0266</td><td>(165.645, 87.716)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>B.Cu</td><td>0.0540</td><td>(172.624, 79.851)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>B.Cu</td><td>0.0540</td><td>(174.770, 79.854)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>F.Cu</td><td>0.0540</td><td>(174.772, 79.866)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>F.Cu</td><td>0.0540</td><td>(174.495, 79.857)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>F.Cu</td><td>0.1232</td><td>(174.141, 79.880)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_30</td><td>F.Cu</td><td>0.1232</td><td>(173.764, 79.974)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_31</td><td>B.Cu</td><td>0.0570</td><td>(174.345, 79.398)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_31</td><td>B.Cu</td><td>0.0570</td><td>(172.414, 79.428)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_31</td><td>F.Cu</td><td>0.0570</td><td>(174.251, 79.510)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>B.Cu</td><td>0.0959</td><td>(174.792, 78.957)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>B.Cu</td><td>0.0959</td><td>(173.648, 78.961)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>B.Cu</td><td>0.0099</td><td>(171.063, 79.097)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>B.Cu</td><td>0.0071</td><td>(172.464, 79.066)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>B.Cu</td><td>0.0099</td><td>(171.747, 79.138)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>F.Cu</td><td>0.2266</td><td>(174.104, 79.006)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>F.Cu</td><td>0.0842</td><td>(173.687, 79.193)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>F.Cu</td><td>0.2266</td><td>(174.548, 78.919)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_32</td><td>F.Cu</td><td>0.0959</td><td>(174.792, 78.957)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_37</td><td>B.Cu</td><td>0.0044</td><td>(173.744, 77.003)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_37</td><td>F.Cu</td><td>0.0044</td><td>(174.088, 76.658)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_38</td><td>B.Cu</td><td>0.0169</td><td>(173.292, 76.556)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_38</td><td>F.Cu</td><td>0.0169</td><td>(173.110, 76.029)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_38</td><td>F.Cu</td><td>0.0169</td><td>(173.798, 76.045)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>B.Cu</td><td>0.0360</td><td>(173.692, 75.434)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>B.Cu</td><td>0.0360</td><td>(173.066, 76.047)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>F.Cu</td><td>0.0008</td><td>(172.490, 75.760)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>F.Cu</td><td>0.0360</td><td>(173.516, 75.597)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_39</td><td>F.Cu</td><td>0.0360</td><td>(173.692, 75.434)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.829, 88.083)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.829, 88.083)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.806, 88.182)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.958, 87.883)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.958, 87.883)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>B.Cu</td><td>0.0084</td><td>(165.806, 88.182)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0039</td><td>(166.231, 87.966)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0039</td><td>(166.561, 87.837)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0084</td><td>(165.907, 88.086)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0039</td><td>(166.561, 87.837)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0039</td><td>(166.231, 87.966)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_4</td><td>F.Cu</td><td>0.0084</td><td>(165.907, 88.086)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_40</td><td>B.Cu</td><td>0.0220</td><td>(172.583, 75.778)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_40</td><td>F.Cu</td><td>0.0220</td><td>(172.983, 75.378)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_41</td><td>B.Cu</td><td>0.0054</td><td>(172.098, 75.419)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_41</td><td>F.Cu</td><td>0.0054</td><td>(172.448, 75.069)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_42</td><td>B.Cu</td><td>0.0182</td><td>(171.607, 75.080)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_42</td><td>F.Cu</td><td>0.0182</td><td>(171.889, 74.798)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_43</td><td>B.Cu</td><td>0.0362</td><td>(171.355, 74.488)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_43</td><td>B.Cu</td><td>0.0362</td><td>(171.324, 74.598)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_43</td><td>F.Cu</td><td>0.0362</td><td>(171.269, 74.452)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_43</td><td>F.Cu</td><td>0.0362</td><td>(171.401, 74.442)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_47</td><td>B.Cu</td><td>0.0085</td><td>(167.015, 74.589)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_47</td><td>B.Cu</td><td>0.0085</td><td>(167.203, 74.868)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_47</td><td>F.Cu</td><td>0.0085</td><td>(167.178, 74.506)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>B.Cu</td><td>0.0011</td><td>(166.774, 75.100)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>B.Cu</td><td>0.0011</td><td>(166.413, 74.737)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>F.Cu</td><td>0.0052</td><td>(166.980, 74.955)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>F.Cu</td><td>0.0052</td><td>(167.635, 75.258)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_48</td><td>F.Cu</td><td>0.0045</td><td>(166.521, 74.844)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_49</td><td>B.Cu</td><td>0.0344</td><td>(166.234, 75.441)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_49</td><td>F.Cu</td><td>0.0344</td><td>(165.915, 75.122)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>B.Cu</td><td>0.0159</td><td>(166.374, 88.345)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>B.Cu</td><td>0.0159</td><td>(166.778, 87.866)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>B.Cu</td><td>0.0159</td><td>(166.374, 88.345)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>B.Cu</td><td>0.0159</td><td>(166.778, 87.866)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0203</td><td>(166.990, 87.991)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0203</td><td>(167.565, 87.625)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0183</td><td>(166.588, 88.205)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0159</td><td>(166.380, 88.418)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0203</td><td>(167.565, 87.625)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0159</td><td>(166.380, 88.418)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0203</td><td>(166.990, 87.991)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_5</td><td>F.Cu</td><td>0.0183</td><td>(166.588, 88.205)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_50</td><td>B.Cu</td><td>0.0185</td><td>(165.752, 75.775)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_50</td><td>F.Cu</td><td>0.0185</td><td>(165.363, 75.386)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>B.Cu</td><td>0.0033</td><td>(165.301, 76.202)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>B.Cu</td><td>0.0033</td><td>(164.839, 75.745)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>F.Cu</td><td>0.0033</td><td>(164.954, 75.744)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>F.Cu</td><td>0.0022</td><td>(166.707, 75.778)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>F.Cu</td><td>0.0033</td><td>(165.814, 75.744)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_51</td><td>F.Cu</td><td>0.0033</td><td>(164.895, 75.745)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>B.Cu</td><td>0.0207</td><td>(164.763, 76.451)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>F.Cu</td><td>0.0207</td><td>(164.414, 76.101)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>F.Cu</td><td>0.0207</td><td>(164.305, 76.002)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>F.Cu</td><td>0.0207</td><td>(164.271, 75.972)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>F.Cu</td><td>0.0085</td><td>(165.520, 76.099)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_52</td><td>F.Cu</td><td>0.0150</td><td>(164.974, 76.197)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_53</td><td>B.Cu</td><td>0.0314</td><td>(165.753, 77.219)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_53</td><td>B.Cu</td><td>0.0552</td><td>(164.225, 76.935)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_53</td><td>F.Cu</td><td>0.0365</td><td>(164.728, 77.108)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_53</td><td>F.Cu</td><td>0.0552</td><td>(164.172, 76.879)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>B.Cu</td><td>0.0218</td><td>(164.009, 77.363)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>B.Cu</td><td>0.0218</td><td>(165.511, 77.433)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>F.Cu</td><td>0.0063</td><td>(164.482, 77.658)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>F.Cu</td><td>0.0218</td><td>(164.035, 77.563)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>F.Cu</td><td>0.0218</td><td>(163.946, 77.385)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_54</td><td>F.Cu</td><td>0.0218</td><td>(163.941, 77.295)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>B.Cu</td><td>0.0974</td><td>(165.234, 77.766)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>B.Cu</td><td>0.0974</td><td>(163.483, 77.721)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>B.Cu</td><td>0.0974</td><td>(163.502, 77.737)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>F.Cu</td><td>0.0869</td><td>(164.062, 77.868)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>F.Cu</td><td>0.0869</td><td>(164.528, 78.026)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>F.Cu</td><td>0.0974</td><td>(163.714, 77.748)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>F.Cu</td><td>0.0974</td><td>(163.483, 77.721)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_55</td><td>F.Cu</td><td>0.0974</td><td>(163.502, 77.737)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_58</td><td>B.Cu</td><td>0.0928</td><td>(164.343, 79.239)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_58</td><td>B.Cu</td><td>0.0352</td><td>(165.237, 79.340)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_58</td><td>F.Cu</td><td>0.0928</td><td>(163.565, 79.237)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_58</td><td>F.Cu</td><td>0.0928</td><td>(164.211, 79.222)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_59</td><td>B.Cu</td><td>0.1431</td><td>(165.905, 79.800)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_59</td><td>B.Cu</td><td>0.1431</td><td>(164.018, 79.727)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_59</td><td>F.Cu</td><td>0.1431</td><td>(164.018, 79.662)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>B.Cu</td><td>0.0201</td><td>(167.002, 88.369)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>B.Cu</td><td>0.0201</td><td>(167.221, 88.077)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>B.Cu</td><td>0.0201</td><td>(167.002, 88.369)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>B.Cu</td><td>0.0201</td><td>(167.221, 88.077)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>F.Cu</td><td>0.0201</td><td>(167.196, 88.452)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_6</td><td>F.Cu</td><td>0.0201</td><td>(167.196, 88.452)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>B.Cu</td><td>0.1152</td><td>(165.646, 80.199)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>B.Cu</td><td>0.1152</td><td>(163.497, 80.162)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>F.Cu</td><td>0.1152</td><td>(163.804, 80.131)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>F.Cu</td><td>0.0488</td><td>(164.122, 80.134)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>F.Cu</td><td>0.0487</td><td>(164.519, 80.082)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_60</td><td>F.Cu</td><td>0.1152</td><td>(163.520, 80.140)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_61</td><td>B.Cu</td><td>0.1824</td><td>(164.012, 80.555)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_61</td><td>B.Cu</td><td>0.1824</td><td>(165.920, 80.579)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_61</td><td>B.Cu</td><td>0.1824</td><td>(163.950, 80.607)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_61</td><td>F.Cu</td><td>0.1824</td><td>(164.060, 80.534)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_61</td><td>F.Cu</td><td>0.1824</td><td>(163.950, 80.607)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_64</td><td>B.Cu</td><td>0.1056</td><td>(164.957, 81.702)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_64</td><td>F.Cu</td><td>0.1056</td><td>(163.987, 81.592)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_64</td><td>F.Cu</td><td>0.1056</td><td>(164.445, 81.577)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_65</td><td>B.Cu</td><td>0.0430</td><td>(166.000, 82.188)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_65</td><td>B.Cu</td><td>0.0596</td><td>(164.720, 82.113)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_65</td><td>F.Cu</td><td>0.0596</td><td>(163.782, 82.106)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_65</td><td>F.Cu</td><td>0.0555</td><td>(164.146, 82.067)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_66</td><td>B.Cu</td><td>0.0464</td><td>(163.965, 82.564)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_66</td><td>B.Cu</td><td>0.0464</td><td>(165.447, 82.579)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_66</td><td>F.Cu</td><td>0.0464</td><td>(163.962, 82.561)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_66</td><td>F.Cu</td><td>0.0464</td><td>(164.061, 82.493)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>B.Cu</td><td>0.1098</td><td>(163.503, 82.987)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>B.Cu</td><td>0.1098</td><td>(165.650, 83.032)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>F.Cu</td><td>0.1098</td><td>(163.808, 83.000)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>F.Cu</td><td>0.0261</td><td>(164.233, 82.933)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_67</td><td>F.Cu</td><td>0.0073</td><td>(164.585, 82.828)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>B.Cu</td><td>0.0172</td><td>(163.545, 83.527)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>B.Cu</td><td>0.0172</td><td>(163.487, 83.589)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>B.Cu</td><td>0.0172</td><td>(165.689, 83.462)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>F.Cu</td><td>0.0172</td><td>(163.487, 83.589)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>F.Cu</td><td>0.0076</td><td>(164.514, 83.229)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>F.Cu</td><td>0.0172</td><td>(163.543, 83.529)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>F.Cu</td><td>0.0172</td><td>(163.774, 83.467)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_68</td><td>F.Cu</td><td>0.0076</td><td>(164.069, 83.346)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_69</td><td>B.Cu</td><td>0.0574</td><td>(163.937, 84.031)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_69</td><td>B.Cu</td><td>0.0574</td><td>(164.068, 83.860)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_69</td><td>F.Cu</td><td>0.0574</td><td>(164.076, 83.803)</td><td></td></tr>
+<tr><td>moved</td><td>/pad_69</td><td>F.Cu</td><td>0.0574</td><td>(163.937, 84.006)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>B.Cu</td><td>0.0040</td><td>(166.475, 88.898)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>B.Cu</td><td>0.0040</td><td>(165.233, 88.805)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>B.Cu</td><td>0.0159</td><td>(172.897, 88.761)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>B.Cu</td><td>0.0159</td><td>(171.705, 88.854)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0718</td><td>(174.726, 81.563)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0830</td><td>(174.353, 81.736)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0631</td><td>(163.873, 78.309)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.1221</td><td>(173.932, 77.965)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0969</td><td>(174.134, 84.960)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0899</td><td>(163.899, 84.986)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0969</td><td>(173.737, 84.867)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.1221</td><td>(174.466, 77.862)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0830</td><td>(174.080, 81.718)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0631</td><td>(164.385, 78.396)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0899</td><td>(164.406, 84.869)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0261</td><td>(174.498, 85.001)</td><td></td></tr>
+<tr><td>moved</td><td>GND</td><td>F.Cu</td><td>0.0761</td><td>(173.744, 81.660)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>B.Cu</td><td>0.0855</td><td>(170.940, 81.893)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>B.Cu</td><td>0.0245</td><td>(175.408, 82.378)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>B.Cu</td><td>0.0245</td><td>(175.402, 82.172)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>B.Cu</td><td>0.2736</td><td>(171.524, 81.997)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>B.Cu</td><td>0.2736</td><td>(173.474, 81.969)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>F.Cu</td><td>0.0372</td><td>(174.244, 82.041)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_0</td><td>F.Cu</td><td>0.0372</td><td>(175.226, 82.203)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.1063</td><td>(167.373, 81.012)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.2199</td><td>(164.838, 81.194)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.1238</td><td>(166.208, 81.050)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.1063</td><td>(166.901, 80.919)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.1238</td><td>(166.601, 80.860)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>B.Cu</td><td>0.2199</td><td>(163.275, 81.493)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>F.Cu</td><td>0.1072</td><td>(164.195, 81.172)</td><td></td></tr>
+<tr><td>moved</td><td>PWR_AUX_1</td><td>F.Cu</td><td>0.1072</td><td>(163.245, 81.472)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.0429</td><td>(175.407, 78.875)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.0059</td><td>(172.470, 78.703)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.0094</td><td>(171.170, 78.775)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.2828</td><td>(174.400, 78.440)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.0094</td><td>(171.785, 78.888)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.0429</td><td>(175.410, 79.215)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>B.Cu</td><td>0.2828</td><td>(173.290, 78.430)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>F.Cu</td><td>0.0429</td><td>(175.405, 79.135)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>F.Cu</td><td>0.2828</td><td>(174.240, 78.360)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_0</td><td>F.Cu</td><td>0.2828</td><td>(175.222, 78.655)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>B.Cu</td><td>0.1410</td><td>(163.615, 84.505)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>B.Cu</td><td>0.1410</td><td>(164.595, 84.258)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>B.Cu</td><td>0.0241</td><td>(162.880, 84.775)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>F.Cu</td><td>0.1506</td><td>(163.240, 84.843)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_CORE_1</td><td>F.Cu</td><td>0.1506</td><td>(164.205, 84.505)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_0</td><td>B.Cu</td><td>0.0805</td><td>(173.899, 85.250)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_0</td><td>B.Cu</td><td>0.0805</td><td>(172.121, 85.100)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>B.Cu</td><td>0.0190</td><td>(175.379, 76.476)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>B.Cu</td><td>0.0041</td><td>(174.781, 76.581)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>B.Cu</td><td>0.0041</td><td>(174.262, 77.192)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>B.Cu</td><td>0.0019</td><td>(172.551, 77.711)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>F.Cu</td><td>0.0440</td><td>(173.710, 77.644)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>F.Cu</td><td>0.0440</td><td>(174.436, 77.195)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_1</td><td>F.Cu</td><td>0.0190</td><td>(175.135, 76.756)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>B.Cu</td><td>0.0166</td><td>(162.890, 78.942)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>B.Cu</td><td>0.0785</td><td>(164.740, 78.768)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>B.Cu</td><td>0.0285</td><td>(166.315, 78.922)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>B.Cu</td><td>0.0785</td><td>(163.101, 79.004)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>F.Cu</td><td>0.0166</td><td>(163.575, 78.751)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>F.Cu</td><td>0.0006</td><td>(164.172, 78.792)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_2</td><td>F.Cu</td><td>0.0166</td><td>(162.950, 78.683)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_3</td><td>B.Cu</td><td>0.0241</td><td>(162.880, 86.017)</td><td></td></tr>
+<tr><td>moved</td><td>VDD_IO_3</td><td>F.Cu</td><td>0.0241</td><td>(163.640, 85.722)</td><td></td></tr>
+</table>
+<h2>Footprints <span class='mut'>(0)</span></h2>
+<div class='mut'>None.</div>
+<h2>Hole gaps that changed <span class='mut'>(460: only pairs under target on either side)</span></h2>
+<table><tr><th>status</th><th>copper ↔ hole</th><th>layer</th><th>A mm</th><th>B mm</th><th>at</th></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_51</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_16</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.190, 86.060)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_16</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.190, 86.060)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_55</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.480, 77.721)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_50</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_50</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_41</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_41</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_40</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_44</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(169.840, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_5</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_12</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(172.514, 88.239)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_5</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_46</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(168.490, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_10</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_46</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(168.490, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_60</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.478, 80.181)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_10</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_49</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_3</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_68</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.487, 83.592)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_20</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.819, 84.119)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_3</td><td>In2.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_38</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.806, 76.052)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_66</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_51</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_20</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.819, 84.119)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_13</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_13</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_IO_3</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.880, 85.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_58</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.547, 79.254)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_46</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(168.490, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_10</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_44</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(169.840, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_IO_3</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.880, 85.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_IO_3</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.880, 85.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_6</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_IO_2</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.890, 78.623)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_60</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.478, 80.181)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_19</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_32</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.822, 78.987)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_19</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_13</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via PWR_AUX_0</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.403, 82.383)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_6</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_IO_2</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.890, 78.623)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_IO_0</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.390, 85.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_6</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_IO_2</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.890, 78.623)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_48</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(166.413, 74.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_48</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(166.413, 74.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_IO_3</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.880, 85.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_65</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.486, 82.104)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_23</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_24</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.793, 82.532)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_19</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_30</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_30</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_61</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.940, 80.607)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_6</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_52</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.241, 75.942)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_IO_2</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.890, 78.623)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_40</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_40</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_12</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(172.514, 88.239)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_27</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_12</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(172.514, 88.239)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_2</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_54</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_49</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_49</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_68</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.487, 83.592)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_68</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.487, 83.592)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_2</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_30</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_2</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_51</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_54</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_IO_1</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.379, 76.751)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_55</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.480, 77.721)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_55</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.480, 77.721)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_58</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.547, 79.254)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_61</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.940, 80.607)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_52</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.241, 75.942)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_58</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.547, 79.254)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_37</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.187, 76.557)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_47</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(167.015, 74.501)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_4</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.783, 88.205)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_44</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(169.840, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_43</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_44</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(169.840, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_27</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_64</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_2</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_60</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.478, 80.181)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_54</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_9</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(169.740, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_60</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.478, 80.181)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_32</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.822, 78.987)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_22</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.415, 83.028)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via PWR_AUX_0</td><td>F.Cu</td><td class=n>0.2292</td><td class=n>0.2505</td><td>(175.403, 82.383)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_55</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.480, 77.721)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via PWR_AUX_0</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.403, 82.383)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_39</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_38</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.806, 76.052)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_0</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.980, 86.510)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_28</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.706, 80.789)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_38</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.806, 76.052)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_IO_1</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.379, 76.751)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_42</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_0</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.980, 86.510)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_31</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_37</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.187, 76.557)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_47</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(167.015, 74.501)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_65</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.486, 82.104)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_67</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_24</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.793, 82.532)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_23</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_42</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_43</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_22</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.415, 83.028)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_21</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_38</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.806, 76.052)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_9</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(169.740, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_39</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_11</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_CORE_0</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.405, 79.220)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_0</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.980, 86.510)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_28</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.706, 80.789)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_CORE_1</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.880, 85.106)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via PWR_AUX_1</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.940, 82.525)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_59</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_42</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_7</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(168.540, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_CORE_1</td><td>F.Cu</td><td class=n>0.2275</td><td class=n>0.2505</td><td>(162.880, 85.106)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_14</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.681, 87.692)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via PWR_AUX_1</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(162.940, 82.525)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_CORE_1</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.880, 85.106)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via PWR_AUX_1</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.940, 82.525)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_67</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_21</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_61</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.940, 80.607)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_52</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.241, 75.942)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_61</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.940, 80.607)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_52</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.241, 75.942)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_1</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_29</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_59</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_CORE_0</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.405, 79.220)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_27</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_11</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_CORE_1</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.880, 85.106)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_64</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_54</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via PWR_AUX_1</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(162.940, 82.525)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_16</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.190, 86.060)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_7</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(168.540, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_50</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_53</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.967, 76.662)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_41</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_14</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.681, 87.692)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_IO_1</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.379, 76.751)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_IO_1</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.379, 76.751)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_53</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.967, 76.662)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_5</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_53</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.967, 76.662)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_37</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.187, 76.557)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_47</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(167.015, 74.501)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_46</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(168.490, 74.660)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_31</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_1</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_37</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.187, 76.557)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_47</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(167.015, 74.501)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_10</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_4</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.783, 88.205)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_43</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_4</td><td>In2.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.783, 88.205)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_43</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_CORE_0</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.405, 79.220)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_3</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_20</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.819, 84.119)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_16</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.190, 86.060)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_9</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(169.740, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_9</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(169.740, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_13</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_15</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.730, 87.051)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_50</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_39</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_53</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.967, 76.662)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_41</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_0</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.980, 86.510)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_39</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_28</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.706, 80.789)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_28</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.706, 80.789)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_42</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_15</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.730, 87.051)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_15</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.730, 87.051)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_4</td><td>In1.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.783, 88.205)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_5</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_67</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_67</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_19</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_69</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(163.937, 84.031)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_21</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_69</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.937, 84.031)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_21</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_3</td><td>In1.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_66</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via VDD_IO_0</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.390, 85.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_20</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.819, 84.119)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_29</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_48</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(166.413, 74.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_15</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.730, 87.051)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_11</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via VDD_IO_0</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.390, 85.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_11</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_7</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(168.540, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_7</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(168.540, 88.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_69</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(163.937, 84.031)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_30</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_14</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.681, 87.692)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_14</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(173.681, 87.692)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_40</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_12</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(172.514, 88.239)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via VDD_IO_0</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(175.390, 85.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In2.Cu  ↔  via /pad_1</td><td>In2.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_49</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND In1.Cu  ↔  via /pad_48</td><td>In1.Cu</td><td class=n>0.2005</td><td class=n>0.2505</td><td>(166.413, 74.734)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via VDD_CORE_0</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2505</td><td>(175.405, 79.220)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2507</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_68</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2508</td><td>(163.487, 83.592)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_29</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>0.2510</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>0.2510</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_0 B.Cu  ↔  via GND</td><td>B.Cu</td><td class=n>0.2060</td><td class=n>0.2514</td><td>(174.858, 81.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_28 B.Cu  ↔  via /pad_29</td><td>B.Cu</td><td class=n>0.2080</td><td class=n>0.2515</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_32 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2516</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_32 pad  ↔  via /pad_31</td><td>all</td><td class=n>0.2050</td><td class=n>0.2517</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_30 B.Cu  ↔  via /pad_31</td><td>B.Cu</td><td class=n>0.2050</td><td class=n>0.2519</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_29 pad  ↔  via /pad_28</td><td>all</td><td class=n>0.1999</td><td class=n>0.2522</td><td>(174.706, 80.789)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_30 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2300</td><td class=n>0.2522</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_CORE_0 F.Cu  ↔  via /pad_32</td><td>F.Cu</td><td class=n>0.2308</td><td class=n>0.2525</td><td>(174.822, 78.987)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND F.Cu  ↔  via /pad_19</td><td>F.Cu</td><td class=n>0.2056</td><td class=n>0.2530</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_55 pad  ↔  via /pad_54</td><td>all</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_IO_2 B.Cu  ↔  via GND</td><td>B.Cu</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(163.816, 78.252)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_60 F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2200</td><td class=n>0.2530</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_24 F.Cu  ↔  via /pad_23</td><td>F.Cu</td><td class=n>0.2201</td><td class=n>0.2530</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND B.Cu  ↔  via /pad_10</td><td>B.Cu</td><td class=n>0.2360</td><td class=n>0.2530</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via GND pad  ↔  via /pad_30</td><td>all</td><td class=n>0.2477</td><td class=n>0.2530</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 F.Cu  ↔  via /pad_64</td><td>F.Cu</td><td class=n>0.2137</td><td class=n>0.2530</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_50 pad  ↔  via /pad_51</td><td>all</td><td class=n>0.2460</td><td class=n>0.2530</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_IO_1 B.Cu  ↔  via /pad_37</td><td>B.Cu</td><td class=n>0.2450</td><td class=n>0.2530</td><td>(174.187, 76.557)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_30 pad  ↔  via GND</td><td>all</td><td class=n>0.2477</td><td class=n>0.2530</td><td>(175.405, 79.848)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_28 F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2382</td><td class=n>0.2530</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_65 pad  ↔  via /pad_64</td><td>all</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_CORE_1 B.Cu  ↔  via /pad_69</td><td>B.Cu</td><td class=n>0.2050</td><td class=n>0.2530</td><td>(163.937, 84.031)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_51 pad  ↔  via /pad_50</td><td>all</td><td class=n>0.2460</td><td class=n>0.2530</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_21 pad  ↔  via /pad_20</td><td>all</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(174.819, 84.119)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_24 pad  ↔  via /pad_23</td><td>all</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_1 B.Cu  ↔  via /pad_64</td><td>B.Cu</td><td class=n>0.2060</td><td class=n>0.2530</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_40 pad  ↔  via /pad_41</td><td>all</td><td class=n>0.2350</td><td class=n>0.2530</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_41 pad  ↔  via /pad_40</td><td>all</td><td class=n>0.2350</td><td class=n>0.2530</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_42 pad  ↔  via /pad_41</td><td>all</td><td class=n>0.2350</td><td class=n>0.2530</td><td>(172.538, 74.978)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_41 pad  ↔  via /pad_42</td><td>all</td><td class=n>0.2350</td><td class=n>0.2530</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 B.Cu  ↔  via /pad_64</td><td>B.Cu</td><td class=n>0.2137</td><td class=n>0.2530</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_IO_2 F.Cu  ↔  via GND</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(163.816, 78.252)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2530</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_59 pad  ↔  via /pad_58</td><td>all</td><td class=n>0.2068</td><td class=n>0.2530</td><td>(163.547, 79.254)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_4 F.Cu  ↔  via /pad_5</td><td>F.Cu</td><td class=n>0.2360</td><td class=n>0.2531</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_55 pad  ↔  via GND</td><td>all</td><td class=n>0.2478</td><td class=n>0.2531</td><td>(163.816, 78.252)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 B.Cu  ↔  via /pad_66</td><td>B.Cu</td><td class=n>0.2188</td><td class=n>0.2531</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via GND pad  ↔  via /pad_55</td><td>all</td><td class=n>0.2478</td><td class=n>0.2531</td><td>(163.480, 77.721)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_61 pad  ↔  via /pad_60</td><td>all</td><td class=n>0.2000</td><td class=n>0.2531</td><td>(163.478, 80.181)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_4 F.Cu  ↔  via /pad_5</td><td>F.Cu</td><td class=n>0.2360</td><td class=n>0.2531</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_0 F.Cu  ↔  via /pad_24</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2531</td><td>(174.793, 82.532)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_42 pad  ↔  via /pad_43</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_43 pad  ↔  via /pad_42</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(171.974, 74.701)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_13 pad  ↔  via /pad_14</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(173.681, 87.692)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 F.Cu  ↔  via /pad_23</td><td>F.Cu</td><td class=n>0.2094</td><td class=n>0.2531</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_52 pad  ↔  via /pad_51</td><td>all</td><td class=n>0.2353</td><td class=n>0.2531</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 B.Cu  ↔  via /pad_23</td><td>B.Cu</td><td class=n>0.2399</td><td class=n>0.2531</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_20 pad  ↔  via /pad_19</td><td>all</td><td class=n>0.2000</td><td class=n>0.2531</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 F.Cu  ↔  via /pad_23</td><td>F.Cu</td><td class=n>0.2094</td><td class=n>0.2531</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2188</td><td class=n>0.2531</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_51 pad  ↔  via /pad_52</td><td>all</td><td class=n>0.2353</td><td class=n>0.2531</td><td>(164.241, 75.942)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_14 pad  ↔  via /pad_13</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_14 B.Cu  ↔  via /pad_13</td><td>B.Cu</td><td class=n>0.2360</td><td class=n>0.2531</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_20 F.Cu  ↔  via /pad_19</td><td>F.Cu</td><td class=n>0.2316</td><td class=n>0.2531</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_10 pad  ↔  via /pad_11</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 B.Cu  ↔  via /pad_21</td><td>B.Cu</td><td class=n>0.2487</td><td class=n>0.2531</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 F.Cu  ↔  via /pad_21</td><td>F.Cu</td><td class=n>0.2438</td><td class=n>0.2531</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 F.Cu  ↔  via /pad_21</td><td>F.Cu</td><td class=n>0.2438</td><td class=n>0.2531</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_53 B.Cu  ↔  via /pad_54</td><td>B.Cu</td><td class=n>0.2235</td><td class=n>0.2531</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via GND pad  ↔  via VDD_CORE_0</td><td>all</td><td class=n>0.2271</td><td class=n>0.2531</td><td>(175.405, 79.220)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via VDD_CORE_0 pad  ↔  via GND</td><td>all</td><td class=n>0.2271</td><td class=n>0.2531</td><td>(175.405, 79.848)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_11 pad  ↔  via /pad_10</td><td>all</td><td class=n>0.2350</td><td class=n>0.2531</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_50 pad  ↔  via /pad_49</td><td>all</td><td class=n>0.2175</td><td class=n>0.2531</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_68 pad  ↔  via /pad_67</td><td>all</td><td class=n>0.2000</td><td class=n>0.2531</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track VDD_CORE_1 F.Cu  ↔  via /pad_69</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2531</td><td>(163.937, 84.031)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via VDD_IO_3 pad  ↔  via VDD_CORE_1</td><td>all</td><td class=n>0.2050</td><td class=n>0.2531</td><td>(162.880, 85.106)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_55 F.Cu  ↔  via GND</td><td>F.Cu</td><td class=n>0.2031</td><td class=n>0.2531</td><td>(163.816, 78.252)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_30 F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2036</td><td class=n>0.2532</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_3 pad  ↔  via /pad_2</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_51 F.Cu  ↔  via /pad_50</td><td>F.Cu</td><td class=n>0.2371</td><td class=n>0.2532</td><td>(165.270, 75.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via VDD_IO_1 pad  ↔  via GND</td><td>all</td><td class=n>0.2153</td><td class=n>0.2532</td><td>(175.401, 77.379)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_2 pad  ↔  via /pad_3</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2211</td><td class=n>0.2532</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_5 pad  ↔  via /pad_4</td><td>all</td><td class=n>0.2487</td><td class=n>0.2532</td><td>(165.783, 88.205)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2211</td><td class=n>0.2532</td><td>(174.250, 81.235)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_4 pad  ↔  via /pad_5</td><td>all</td><td class=n>0.2487</td><td class=n>0.2532</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_67 pad  ↔  via /pad_66</td><td>all</td><td class=n>0.2261</td><td class=n>0.2532</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_52 F.Cu  ↔  via /pad_51</td><td>F.Cu</td><td class=n>0.2400</td><td class=n>0.2532</td><td>(164.837, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_69 pad  ↔  via /pad_68</td><td>all</td><td class=n>0.2000</td><td class=n>0.2532</td><td>(163.487, 83.592)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_66 pad  ↔  via /pad_67</td><td>all</td><td class=n>0.2261</td><td class=n>0.2532</td><td>(163.480, 82.964)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_22 pad  ↔  via /pad_21</td><td>all</td><td class=n>0.2000</td><td class=n>0.2532</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_39 pad  ↔  via /pad_40</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(173.079, 75.297)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_40 pad  ↔  via /pad_39</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_5 pad  ↔  via /pad_6</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_6 pad  ↔  via /pad_5</td><td>all</td><td class=n>0.2350</td><td class=n>0.2532</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_39 pad  ↔  via /pad_38</td><td>all</td><td class=n>0.2350</td><td class=n>0.2533</td><td>(173.806, 76.052)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_38 pad  ↔  via /pad_39</td><td>all</td><td class=n>0.2350</td><td class=n>0.2533</td><td>(173.692, 75.434)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_12 F.Cu  ↔  via /pad_11</td><td>F.Cu</td><td class=n>0.2459</td><td class=n>0.2533</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>U102.68 pad  ↔  via /pad_66</td><td>all</td><td class=n>0.2074</td><td class=n>0.2533</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_11 F.Cu  ↔  via /pad_10</td><td>F.Cu</td><td class=n>0.2400</td><td class=n>0.2533</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_14 B.Cu  ↔  via /pad_13</td><td>B.Cu</td><td class=n>0.2360</td><td class=n>0.2534</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_14 B.Cu  ↔  via /pad_13</td><td>B.Cu</td><td class=n>0.2360</td><td class=n>0.2534</td><td>(173.143, 88.016)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND B.Cu  ↔  via /pad_6</td><td>B.Cu</td><td class=n>0.2360</td><td class=n>0.2534</td><td>(167.002, 88.444)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_48 F.Cu  ↔  via /pad_47</td><td>F.Cu</td><td class=n>0.2400</td><td class=n>0.2534</td><td>(167.015, 74.501)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_67 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2275</td><td class=n>0.2534</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_67 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>0.2535</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_54 pad  ↔  via /pad_53</td><td>all</td><td class=n>0.2000</td><td class=n>0.2535</td><td>(163.967, 76.662)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2001</td><td class=n>0.2535</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2001</td><td class=n>0.2535</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_53 F.Cu  ↔  via /pad_54</td><td>F.Cu</td><td class=n>0.2235</td><td class=n>0.2535</td><td>(163.937, 77.290)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_2 pad  ↔  via /pad_1</td><td>all</td><td class=n>0.2350</td><td class=n>0.2536</td><td>(164.256, 87.112)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_1 pad  ↔  via /pad_2</td><td>all</td><td class=n>0.2350</td><td class=n>0.2536</td><td>(164.703, 87.554)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_12 pad  ↔  via /pad_11</td><td>all</td><td class=n>0.2350</td><td class=n>0.2536</td><td>(171.895, 88.348)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_11 pad  ↔  via /pad_12</td><td>all</td><td class=n>0.2350</td><td class=n>0.2536</td><td>(172.514, 88.239)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_60 F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2031</td><td class=n>0.2536</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 F.Cu  ↔  via /pad_23</td><td>F.Cu</td><td class=n>0.2099</td><td class=n>0.2537</td><td>(174.306, 82.928)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_27 pad  ↔  via GND</td><td>all</td><td class=n>0.2000</td><td class=n>0.2540</td><td>(174.858, 81.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_2 F.Cu  ↔  via /pad_3</td><td>F.Cu</td><td class=n>0.2442</td><td class=n>0.2554</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_2 F.Cu  ↔  via /pad_3</td><td>F.Cu</td><td class=n>0.2442</td><td class=n>0.2554</td><td>(165.274, 87.816)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track GND F.Cu  ↔  via /pad_19</td><td>F.Cu</td><td class=n>0.2056</td><td class=n>0.2554</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_42 F.Cu  ↔  via /pad_43</td><td>F.Cu</td><td class=n>0.2405</td><td class=n>0.2560</td><td>(171.403, 74.440)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_60 F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2036</td><td class=n>0.2561</td><td>(163.990, 79.699)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_22 B.Cu  ↔  via /pad_21</td><td>B.Cu</td><td class=n>0.2487</td><td class=n>0.2566</td><td>(175.198, 83.618)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_20 B.Cu  ↔  via /pad_19</td><td>B.Cu</td><td class=n>0.2366</td><td class=n>0.2568</td><td>(174.308, 84.484)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_4 F.Cu  ↔  via /pad_5</td><td>F.Cu</td><td class=n>0.2387</td><td class=n>0.2570</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_4 F.Cu  ↔  via /pad_5</td><td>F.Cu</td><td class=n>0.2387</td><td class=n>0.2570</td><td>(166.374, 88.418)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_67 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2041</td><td class=n>0.2572</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_31 pad  ↔  via /pad_30</td><td>all</td><td class=n>0.2000</td><td class=n>0.2585</td><td>(174.777, 79.861)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_30 F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2036</td><td class=n>0.2591</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_50 F.Cu  ↔  via /pad_49</td><td>F.Cu</td><td class=n>0.2444</td><td class=n>0.2596</td><td>(165.838, 75.022)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_30 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2357</td><td class=n>0.2627</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_11 F.Cu  ↔  via /pad_10</td><td>F.Cu</td><td class=n>0.2455</td><td class=n>0.2627</td><td>(171.268, 88.398)</td></tr>
+<tr><td class='fixed'>fixed</td><td>via /pad_30 pad  ↔  via /pad_29</td><td>all</td><td class=n>0.2000</td><td class=n>0.2633</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2253</td><td class=n>0.2668</td><td>(163.962, 82.561)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 F.Cu  ↔  via /pad_64</td><td>F.Cu</td><td class=n>0.2313</td><td class=n>0.2677</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_65 F.Cu  ↔  via /pad_64</td><td>F.Cu</td><td class=n>0.2334</td><td class=n>0.2712</td><td>(163.924, 81.654)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_32 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2083</td><td class=n>0.2749</td><td>(174.347, 79.396)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_55 F.Cu  ↔  via GND</td><td>F.Cu</td><td class=n>0.2061</td><td class=n>0.2761</td><td>(163.816, 78.252)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_28 F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2400</td><td class=n>0.2831</td><td>(174.314, 80.300)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_1 F.Cu  ↔  via /pad_61</td><td>F.Cu</td><td class=n>0.2150</td><td class=n>0.2913</td><td>(163.940, 80.607)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop GND F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2031</td><td class=n>≥0.30</td><td>(174.295, 81.208)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_60 B.Cu  ↔  via /pad_61</td><td>B.Cu</td><td class=n>0.2015</td><td class=n>≥0.30</td><td>(163.840, 80.760)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_54 F.Cu  ↔  via /pad_55</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(163.574, 77.747)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_52 F.Cu  ↔  via /pad_51</td><td>F.Cu</td><td class=n>0.2351</td><td class=n>≥0.30</td><td>(164.840, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_55 F.Cu  ↔  via GND</td><td>F.Cu</td><td class=n>0.2476</td><td class=n>≥0.30</td><td>(163.840, 78.310)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_11 B.Cu  ↔  via /pad_10</td><td>B.Cu</td><td class=n>0.2359</td><td class=n>≥0.30</td><td>(171.290, 88.410)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_58</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>≥0.30</td><td>(163.640, 79.260)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_52 B.Cu  ↔  via /pad_51</td><td>B.Cu</td><td class=n>0.2411</td><td class=n>≥0.30</td><td>(164.840, 75.745)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_24 F.Cu  ↔  via /pad_23</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.320, 82.880)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_32</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>≥0.30</td><td>(174.750, 79.050)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_22</td><td>B.Cu</td><td class=n>0.2266</td><td class=n>≥0.30</td><td>(175.415, 83.133)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_58 B.Cu  ↔  via /pad_59</td><td>B.Cu</td><td class=n>0.2154</td><td class=n>≥0.30</td><td>(163.880, 79.790)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_68 B.Cu  ↔  via /pad_67</td><td>B.Cu</td><td class=n>0.2464</td><td class=n>≥0.30</td><td>(163.580, 83.010)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_65 F.Cu  ↔  via /pad_64</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(163.880, 81.750)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_68 F.Cu  ↔  via /pad_67</td><td>F.Cu</td><td class=n>0.2022</td><td class=n>≥0.30</td><td>(163.580, 83.010)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_58 F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2164</td><td class=n>≥0.30</td><td>(163.880, 79.790)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_67 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2180</td><td class=n>≥0.30</td><td>(164.002, 82.582)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_30 B.Cu  ↔  via /pad_29</td><td>B.Cu</td><td class=n>0.2011</td><td class=n>≥0.30</td><td>(174.380, 80.330)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_28 B.Cu  ↔  via /pad_29</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.380, 80.330)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_68 B.Cu  ↔  via /pad_67</td><td>B.Cu</td><td class=n>0.2021</td><td class=n>≥0.30</td><td>(163.580, 83.010)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_68 B.Cu  ↔  via /pad_69</td><td>B.Cu</td><td class=n>0.2024</td><td class=n>≥0.30</td><td>(163.910, 83.980)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_0 B.Cu  ↔  U102.80 hole</td><td>B.Cu</td><td class=n>0.2010</td><td class=n>≥0.30</td><td>(171.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_32 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2000</td><td class=n>≥0.30</td><td>(174.330, 79.450)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(164.283, 87.096)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_69 F.Cu  ↔  via /pad_68</td><td>F.Cu</td><td class=n>0.2134</td><td class=n>≥0.30</td><td>(163.498, 83.579)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_53 B.Cu  ↔  via /pad_54</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(163.916, 77.284)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_42 B.Cu  ↔  via /pad_43</td><td>B.Cu</td><td class=n>0.2493</td><td class=n>≥0.30</td><td>(171.436, 74.456)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_14 B.Cu  ↔  via /pad_13</td><td>B.Cu</td><td class=n>0.2310</td><td class=n>≥0.30</td><td>(173.147, 88.005)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND B.Cu  ↔  via /pad_59</td><td>B.Cu</td><td class=n>0.2255</td><td class=n>≥0.30</td><td>(163.880, 79.790)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_21 F.Cu  ↔  via /pad_20</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.810, 84.110)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_38 F.Cu  ↔  via /pad_39</td><td>F.Cu</td><td class=n>0.2356</td><td class=n>≥0.30</td><td>(173.657, 75.443)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_39 B.Cu  ↔  via /pad_40</td><td>B.Cu</td><td class=n>0.2387</td><td class=n>≥0.30</td><td>(173.070, 75.277)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_42 F.Cu  ↔  via /pad_43</td><td>F.Cu</td><td class=n>0.2378</td><td class=n>≥0.30</td><td>(171.436, 74.456)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_60 B.Cu  ↔  via /pad_59</td><td>B.Cu</td><td class=n>0.2339</td><td class=n>≥0.30</td><td>(163.880, 79.790)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_2 F.Cu  ↔  via /pad_3</td><td>F.Cu</td><td class=n>0.2376</td><td class=n>≥0.30</td><td>(165.250, 87.804)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_30 F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.380, 80.330)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_67 B.Cu  ↔  via /pad_66</td><td>B.Cu</td><td class=n>0.2219</td><td class=n>≥0.30</td><td>(164.002, 82.582)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_60 F.Cu  ↔  via /pad_59</td><td>F.Cu</td><td class=n>0.2162</td><td class=n>≥0.30</td><td>(163.880, 79.790)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_68 B.Cu  ↔  via /pad_67</td><td>B.Cu</td><td class=n>0.2464</td><td class=n>≥0.30</td><td>(163.580, 83.010)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_1 B.Cu  ↔  U102.77 hole</td><td>B.Cu</td><td class=n>0.2067</td><td class=n>≥0.30</td><td>(166.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_5 F.Cu  ↔  via /pad_6</td><td>F.Cu</td><td class=n>0.2175</td><td class=n>≥0.30</td><td>(166.990, 88.460)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_51 F.Cu  ↔  via /pad_50</td><td>F.Cu</td><td class=n>0.2361</td><td class=n>≥0.30</td><td>(165.279, 75.306)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_61 F.Cu  ↔  via /pad_60</td><td>F.Cu</td><td class=n>0.2370</td><td class=n>≥0.30</td><td>(163.503, 80.294)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_28 F.Cu  ↔  via /pad_27</td><td>F.Cu</td><td class=n>0.2381</td><td class=n>≥0.30</td><td>(174.295, 81.208)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_60 F.Cu  ↔  via /pad_61</td><td>F.Cu</td><td class=n>0.2018</td><td class=n>≥0.30</td><td>(163.840, 80.760)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_32</td><td>F.Cu</td><td class=n>0.2255</td><td class=n>≥0.30</td><td>(174.750, 79.050)</td></tr>
+<tr><td class='fixed'>fixed</td><td>zone GND F.Cu  ↔  via /pad_22</td><td>F.Cu</td><td class=n>0.2266</td><td class=n>≥0.30</td><td>(175.415, 83.133)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_2 F.Cu  ↔  via /pad_3</td><td>F.Cu</td><td class=n>0.2376</td><td class=n>≥0.30</td><td>(165.250, 87.804)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_68 F.Cu  ↔  via /pad_69</td><td>F.Cu</td><td class=n>0.2022</td><td class=n>≥0.30</td><td>(163.910, 83.980)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_12 F.Cu  ↔  via /pad_11</td><td>F.Cu</td><td class=n>0.2353</td><td class=n>≥0.30</td><td>(171.896, 88.343)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_1 B.Cu  ↔  U102.77 hole</td><td>B.Cu</td><td class=n>0.2010</td><td class=n>≥0.30</td><td>(166.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track /pad_27 B.Cu  ↔  U102.80 hole</td><td>B.Cu</td><td class=n>0.2260</td><td class=n>≥0.30</td><td>(171.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_39 F.Cu  ↔  via /pad_40</td><td>F.Cu</td><td class=n>0.2382</td><td class=n>≥0.30</td><td>(173.070, 75.277)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_1 F.Cu  ↔  via /pad_2</td><td>F.Cu</td><td class=n>0.2351</td><td class=n>≥0.30</td><td>(164.700, 87.541)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_32 B.Cu  ↔  via /pad_31</td><td>B.Cu</td><td class=n>0.2011</td><td class=n>≥0.30</td><td>(174.330, 79.450)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_55 B.Cu  ↔  via GND</td><td>B.Cu</td><td class=n>0.2446</td><td class=n>≥0.30</td><td>(163.840, 78.310)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_65 F.Cu  ↔  via /pad_66</td><td>F.Cu</td><td class=n>0.2288</td><td class=n>≥0.30</td><td>(164.002, 82.582)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_67 B.Cu  ↔  via /pad_68</td><td>B.Cu</td><td class=n>0.2275</td><td class=n>≥0.30</td><td>(163.498, 83.579)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_21 B.Cu  ↔  via /pad_20</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.810, 84.110)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_20 F.Cu  ↔  via /pad_19</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.351, 84.457)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_11 F.Cu  ↔  via /pad_10</td><td>F.Cu</td><td class=n>0.2140</td><td class=n>≥0.30</td><td>(171.290, 88.410)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_5 F.Cu  ↔  via /pad_6</td><td>F.Cu</td><td class=n>0.2175</td><td class=n>≥0.30</td><td>(166.990, 88.460)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_40 F.Cu  ↔  via /pad_41</td><td>F.Cu</td><td class=n>0.2369</td><td class=n>≥0.30</td><td>(172.536, 74.983)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_0 B.Cu  ↔  U102.80 hole</td><td>B.Cu</td><td class=n>0.2276</td><td class=n>≥0.30</td><td>(171.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_50 F.Cu  ↔  via /pad_49</td><td>F.Cu</td><td class=n>0.2192</td><td class=n>≥0.30</td><td>(165.807, 75.038)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_14 F.Cu  ↔  via /pad_13</td><td>F.Cu</td><td class=n>0.2326</td><td class=n>≥0.30</td><td>(173.147, 88.005)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_55 B.Cu  ↔  via /pad_54</td><td>B.Cu</td><td class=n>0.2016</td><td class=n>≥0.30</td><td>(163.916, 77.284)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_39 F.Cu  ↔  via /pad_38</td><td>F.Cu</td><td class=n>0.2367</td><td class=n>≥0.30</td><td>(173.802, 76.036)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_22 B.Cu  ↔  via /pad_21</td><td>B.Cu</td><td class=n>0.2044</td><td class=n>≥0.30</td><td>(175.131, 83.633)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_39 B.Cu  ↔  via /pad_38</td><td>B.Cu</td><td class=n>0.2370</td><td class=n>≥0.30</td><td>(173.802, 76.036)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_5 B.Cu  ↔  via /pad_6</td><td>B.Cu</td><td class=n>0.2371</td><td class=n>≥0.30</td><td>(166.990, 88.460)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_0 F.Cu  ↔  via /pad_1</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(164.283, 87.096)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_32 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.330, 79.450)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop VDD_IO_1 F.Cu  ↔  via GND</td><td>F.Cu</td><td class=n>0.2301</td><td class=n>≥0.30</td><td>(175.400, 77.360)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop VDD_IO_3 F.Cu  ↔  via VDD_CORE_1</td><td>F.Cu</td><td class=n>0.2169</td><td class=n>≥0.30</td><td>(162.880, 85.130)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_20 B.Cu  ↔  via /pad_19</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.351, 84.457)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_65 B.Cu  ↔  via /pad_64</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(163.880, 81.750)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop PWR_AUX_0 F.Cu  ↔  via /pad_24</td><td>F.Cu</td><td class=n>0.2381</td><td class=n>≥0.30</td><td>(174.760, 82.510)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_41 F.Cu  ↔  via /pad_42</td><td>F.Cu</td><td class=n>0.2374</td><td class=n>≥0.30</td><td>(171.990, 74.710)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_55 F.Cu  ↔  via /pad_54</td><td>F.Cu</td><td class=n>0.2010</td><td class=n>≥0.30</td><td>(163.916, 77.284)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_50 B.Cu  ↔  via /pad_49</td><td>B.Cu</td><td class=n>0.2359</td><td class=n>≥0.30</td><td>(165.807, 75.038)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_30 F.Cu  ↔  via /pad_31</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.330, 79.450)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_1 F.Cu  ↔  via /pad_2</td><td>F.Cu</td><td class=n>0.2351</td><td class=n>≥0.30</td><td>(164.700, 87.541)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_53 F.Cu  ↔  via /pad_54</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(163.916, 77.284)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_12 B.Cu  ↔  via /pad_11</td><td>B.Cu</td><td class=n>0.2359</td><td class=n>≥0.30</td><td>(171.896, 88.343)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_28 F.Cu  ↔  via /pad_29</td><td>F.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.380, 80.330)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_65 B.Cu  ↔  via /pad_66</td><td>B.Cu</td><td class=n>0.2284</td><td class=n>≥0.30</td><td>(164.002, 82.582)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_1 B.Cu  ↔  U102.77 hole</td><td>B.Cu</td><td class=n>0.2067</td><td class=n>≥0.30</td><td>(166.640, 81.425)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_5 B.Cu  ↔  via /pad_6</td><td>B.Cu</td><td class=n>0.2371</td><td class=n>≥0.30</td><td>(166.990, 88.460)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_22 F.Cu  ↔  via /pad_21</td><td>F.Cu</td><td class=n>0.2037</td><td class=n>≥0.30</td><td>(175.131, 83.633)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_24 B.Cu  ↔  via /pad_23</td><td>B.Cu</td><td class=n>0.2065</td><td class=n>≥0.30</td><td>(174.320, 82.880)</td></tr>
+<tr><td class='fixed'>fixed</td><td>teardrop /pad_30 B.Cu  ↔  via /pad_31</td><td>B.Cu</td><td class=n>0.2005</td><td class=n>≥0.30</td><td>(174.330, 79.450)</td></tr>
+<tr><td class='fixed'>fixed</td><td>track PWR_AUX_0 B.Cu  ↔  U102.80 hole</td><td>B.Cu</td><td class=n>0.2276</td><td class=n>≥0.30</td><td>(171.640, 81.425)</td></tr>
+</table>
+<h2>F.Cu <span class='mut'>(96654 px changed at 110 px/mm, 15 crops)</span></h2>
+<a href='F_Cu.png'><img src='F_Cu.png' loading='lazy'></a>
+<div class='crops'>
+<figure><a href='F_Cu_crop1.png'><img src='F_Cu_crop1.png' loading='lazy'></a><figcaption>1: x 163.37–166.07, y 74.74–77.84 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop2.png'><img src='F_Cu_crop2.png' loading='lazy'></a><figcaption>2: x 162.33–165.08, y 76.74–80.63 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop3.png'><img src='F_Cu_crop3.png' loading='lazy'></a><figcaption>3: x 162.39–165.14, y 79.58–83.38 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop4.png'><img src='F_Cu_crop4.png' loading='lazy'></a><figcaption>4: x 162.33–165.06, y 82.37–85.68 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop5.png'><img src='F_Cu_crop5.png' loading='lazy'></a><figcaption>5: x 162.33–166.19, y 85.16–88.37 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop6.png'><img src='F_Cu_crop6.png' loading='lazy'></a><figcaption>6: x 165.26–169.04, y 73.95–76.33 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop7.png'><img src='F_Cu_crop7.png' loading='lazy'></a><figcaption>7: x 165.23–169.09, y 87.07–89.01 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop8.png'><img src='F_Cu_crop8.png' loading='lazy'></a><figcaption>8: x 169.19–172.19, y 87.27–88.96 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop9.png'><img src='F_Cu_crop9.png' loading='lazy'></a><figcaption>9: x 171.21–174.28, y 86.50–88.90 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop10.png'><img src='F_Cu_crop10.png' loading='lazy'></a><figcaption>10: x 170.72–173.66, y 73.89–76.58 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop11.png'><img src='F_Cu_crop11.png' loading='lazy'></a><figcaption>11: x 172.95–175.93, y 74.88–77.77 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop12.png'><img src='F_Cu_crop12.png' loading='lazy'></a><figcaption>12: x 173.14–175.96, y 76.81–80.58 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop13.png'><img src='F_Cu_crop13.png' loading='lazy'></a><figcaption>13: x 173.19–175.97, y 79.75–83.68 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop14.png'><img src='F_Cu_crop14.png' loading='lazy'></a><figcaption>14: x 173.19–175.94, y 82.66–86.61 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='F_Cu_crop15.png'><img src='F_Cu_crop15.png' loading='lazy'></a><figcaption>15: x 169.04–170.64, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+</div>
+<h2>In1.Cu <span class='mut'>(75423 px changed at 110 px/mm, 20 crops)</span></h2>
+<a href='In1_Cu.png'><img src='In1_Cu.png' loading='lazy'></a>
+<div class='crops'>
+<figure><a href='In1_Cu_crop1.png'><img src='In1_Cu_crop1.png' loading='lazy'></a><figcaption>1: x 163.39–165.39, y 75.19–77.26 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop2.png'><img src='In1_Cu_crop2.png' loading='lazy'></a><figcaption>2: x 162.33–164.49, y 76.73–79.81 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop3.png'><img src='In1_Cu_crop3.png' loading='lazy'></a><figcaption>3: x 162.93–164.54, y 79.15–81.31 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop4.png'><img src='In1_Cu_crop4.png' loading='lazy'></a><figcaption>4: x 162.33–164.55, y 81.10–84.58 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop5.png'><img src='In1_Cu_crop5.png' loading='lazy'></a><figcaption>5: x 164.72–167.57, y 73.95–75.86 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop6.png'><img src='In1_Cu_crop6.png' loading='lazy'></a><figcaption>6: x 170.72–174.28, y 86.50–88.96 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop7.png'><img src='In1_Cu_crop7.png' loading='lazy'></a><figcaption>7: x 170.85–173.63, y 73.89–75.85 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop8.png'><img src='In1_Cu_crop8.png' loading='lazy'></a><figcaption>8: x 172.93–174.53, y 74.88–76.60 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop9.png'><img src='In1_Cu_crop9.png' loading='lazy'></a><figcaption>9: x 173.64–175.95, y 76.01–78.49 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop10.png'><img src='In1_Cu_crop10.png' loading='lazy'></a><figcaption>10: x 173.76–175.97, y 81.83–84.67 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop11.png'><img src='In1_Cu_crop11.png' loading='lazy'></a><figcaption>11: x 173.64–175.94, y 83.91–86.61 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop12.png'><img src='In1_Cu_crop12.png' loading='lazy'></a><figcaption>12: x 163.43–165.82, y 85.96–88.37 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop13.png'><img src='In1_Cu_crop13.png' loading='lazy'></a><figcaption>13: x 165.23–167.55, y 87.53–89.13 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop14.png'><img src='In1_Cu_crop14.png' loading='lazy'></a><figcaption>14: x 173.70–175.96, y 78.44–81.97 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop15.png'><img src='In1_Cu_crop15.png' loading='lazy'></a><figcaption>15: x 163.02–164.62, y 84.21–85.81 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop16.png'><img src='In1_Cu_crop16.png' loading='lazy'></a><figcaption>16: x 162.08–163.68, y 84.56–86.28 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop17.png'><img src='In1_Cu_crop17.png' loading='lazy'></a><figcaption>17: x 167.69–169.29, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop18.png'><img src='In1_Cu_crop18.png' loading='lazy'></a><figcaption>18: x 169.04–170.64, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop19.png'><img src='In1_Cu_crop19.png' loading='lazy'></a><figcaption>19: x 168.94–170.54, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In1_Cu_crop20.png'><img src='In1_Cu_crop20.png' loading='lazy'></a><figcaption>20: x 167.74–169.34, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+</div>
+<h2>In2.Cu <span class='mut'>(75423 px changed at 110 px/mm, 20 crops)</span></h2>
+<a href='In2_Cu.png'><img src='In2_Cu.png' loading='lazy'></a>
+<div class='crops'>
+<figure><a href='In2_Cu_crop1.png'><img src='In2_Cu_crop1.png' loading='lazy'></a><figcaption>1: x 163.39–165.39, y 75.19–77.26 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop2.png'><img src='In2_Cu_crop2.png' loading='lazy'></a><figcaption>2: x 162.33–164.49, y 76.73–79.81 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop3.png'><img src='In2_Cu_crop3.png' loading='lazy'></a><figcaption>3: x 162.93–164.54, y 79.15–81.31 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop4.png'><img src='In2_Cu_crop4.png' loading='lazy'></a><figcaption>4: x 162.33–164.55, y 81.10–84.58 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop5.png'><img src='In2_Cu_crop5.png' loading='lazy'></a><figcaption>5: x 164.72–167.57, y 73.95–75.86 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop6.png'><img src='In2_Cu_crop6.png' loading='lazy'></a><figcaption>6: x 170.72–174.28, y 86.50–88.96 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop7.png'><img src='In2_Cu_crop7.png' loading='lazy'></a><figcaption>7: x 170.85–173.63, y 73.89–75.85 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop8.png'><img src='In2_Cu_crop8.png' loading='lazy'></a><figcaption>8: x 172.93–174.53, y 74.88–76.60 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop9.png'><img src='In2_Cu_crop9.png' loading='lazy'></a><figcaption>9: x 173.64–175.95, y 76.01–78.49 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop10.png'><img src='In2_Cu_crop10.png' loading='lazy'></a><figcaption>10: x 173.76–175.97, y 81.83–84.67 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop11.png'><img src='In2_Cu_crop11.png' loading='lazy'></a><figcaption>11: x 173.64–175.94, y 83.91–86.61 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop12.png'><img src='In2_Cu_crop12.png' loading='lazy'></a><figcaption>12: x 163.43–165.82, y 85.96–88.37 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop13.png'><img src='In2_Cu_crop13.png' loading='lazy'></a><figcaption>13: x 165.23–167.55, y 87.53–89.13 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop14.png'><img src='In2_Cu_crop14.png' loading='lazy'></a><figcaption>14: x 173.70–175.96, y 78.44–81.97 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop15.png'><img src='In2_Cu_crop15.png' loading='lazy'></a><figcaption>15: x 163.02–164.62, y 84.21–85.81 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop16.png'><img src='In2_Cu_crop16.png' loading='lazy'></a><figcaption>16: x 162.08–163.68, y 84.56–86.28 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop17.png'><img src='In2_Cu_crop17.png' loading='lazy'></a><figcaption>17: x 167.69–169.29, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop18.png'><img src='In2_Cu_crop18.png' loading='lazy'></a><figcaption>18: x 169.04–170.64, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop19.png'><img src='In2_Cu_crop19.png' loading='lazy'></a><figcaption>19: x 168.94–170.54, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='In2_Cu_crop20.png'><img src='In2_Cu_crop20.png' loading='lazy'></a><figcaption>20: x 167.74–169.34, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+</div>
+<h2>B.Cu <span class='mut'>(161011 px changed at 110 px/mm, 24 crops)</span></h2>
+<a href='B_Cu.png'><img src='B_Cu.png' loading='lazy'></a>
+<div class='crops'>
+<figure><a href='B_Cu_crop1.png'><img src='B_Cu_crop1.png' loading='lazy'></a><figcaption>1: x 163.37–165.39, y 75.19–77.91 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop2.png'><img src='B_Cu_crop2.png' loading='lazy'></a><figcaption>2: x 162.33–165.33, y 77.17–80.73 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop3.png'><img src='B_Cu_crop3.png' loading='lazy'></a><figcaption>3: x 162.39–165.51, y 79.72–83.58 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop4.png'><img src='B_Cu_crop4.png' loading='lazy'></a><figcaption>4: x 162.33–165.15, y 82.60–86.57 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop5.png'><img src='B_Cu_crop5.png' loading='lazy'></a><figcaption>5: x 163.43–165.44, y 85.96–88.10 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop6.png'><img src='B_Cu_crop6.png' loading='lazy'></a><figcaption>6: x 164.72–167.75, y 73.95–77.78 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop7.png'><img src='B_Cu_crop7.png' loading='lazy'></a><figcaption>7: x 164.68–166.87, y 76.88–80.80 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop8.png'><img src='B_Cu_crop8.png' loading='lazy'></a><figcaption>8: x 164.90–167.92, y 80.03–83.61 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop9.png'><img src='B_Cu_crop9.png' loading='lazy'></a><figcaption>9: x 164.89–166.49, y 82.66–84.26 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop10.png'><img src='B_Cu_crop10.png' loading='lazy'></a><figcaption>10: x 164.68–167.77, y 87.08–89.45 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop11.png'><img src='B_Cu_crop11.png' loading='lazy'></a><figcaption>11: x 170.77–173.63, y 73.89–76.60 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop12.png'><img src='B_Cu_crop12.png' loading='lazy'></a><figcaption>12: x 170.51–173.17, y 77.16–80.41 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop13.png'><img src='B_Cu_crop13.png' loading='lazy'></a><figcaption>13: x 170.34–173.53, y 79.74–82.90 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop14.png'><img src='B_Cu_crop14.png' loading='lazy'></a><figcaption>14: x 171.51–173.11, y 82.64–85.65 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop15.png'><img src='B_Cu_crop15.png' loading='lazy'></a><figcaption>15: x 170.65–173.70, y 86.36–89.40 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop16.png'><img src='B_Cu_crop16.png' loading='lazy'></a><figcaption>16: x 172.74–175.93, y 74.88–77.74 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop17.png'><img src='B_Cu_crop17.png' loading='lazy'></a><figcaption>17: x 172.64–175.96, y 76.81–80.42 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop18.png'><img src='B_Cu_crop18.png' loading='lazy'></a><figcaption>18: x 172.81–175.97, y 79.74–83.63 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop19.png'><img src='B_Cu_crop19.png' loading='lazy'></a><figcaption>19: x 172.82–175.97, y 82.58–85.81 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop20.png'><img src='B_Cu_crop20.png' loading='lazy'></a><figcaption>20: x 172.62–174.74, y 85.51–88.25 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop21.png'><img src='B_Cu_crop21.png' loading='lazy'></a><figcaption>21: x 169.04–170.64, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop22.png'><img src='B_Cu_crop22.png' loading='lazy'></a><figcaption>22: x 168.94–170.54, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop23.png'><img src='B_Cu_crop23.png' loading='lazy'></a><figcaption>23: x 167.74–169.34, y 87.46–89.06 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+<figure><a href='B_Cu_crop24.png'><img src='B_Cu_crop24.png' loading='lazy'></a><figcaption>24: x 167.69–169.29, y 73.86–75.46 mm. Label per hole: its smallest changed gap A→B (white = passes in B, yellow = still under).</figcaption></figure>
+</div>
+</body></html>
