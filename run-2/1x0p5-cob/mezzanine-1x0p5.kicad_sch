@@ -6142,7 +6142,7 @@
 				)
 			)
 		)
-		(property "Footprint" "WaferSpace:waferspace_1x0p5_padring_v0.1"
+		(property "Footprint" "WaferSpace:ws_1x0p5_round_padring_v7"
 			(at 180.34 105.41 0)
 			(hide yes)
 			(show_name no)
